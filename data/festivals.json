@@ -12648,5 +12648,298 @@
         ]
       }
     ]
+  },
+  {
+    "id": "ipt-final-2026",
+    "slug": "ipt-final-dublin-january-2027",
+    "name": "IPT Final 2026 — Dublin January 2027",
+    "tour": "Irish Poker Tour",
+    "destinationId": "ireland/dublin",
+    "startDate": "2027-01-01",
+    "endDate": "2027-01-04",
+    "dateNote": "Whole festival 2027-01-01 to 2027-01-04. Selected highlights only.",
+    "timezone": "Europe/Dublin",
+    "venue": {
+      "name": "The Green Isle Hotel",
+      "address": "St John’s Drive, Newlands Cross, Clondalkin, Dublin 22, Ireland, D22 F9F4",
+      "url": "https://greenislehotel.com/"
+    },
+    "status": "scheduled",
+    "description": "The 2026 season final takes place January 1–4, 2027 in Clondalkin. The EUR 200 Main Event has a EUR 200,000 guarantee; selected alternatives include the Mini Main and New Year’s Freezeout.",
+    "registration": "Confirm admission and payment requirements with the organizer. Prize-pool deductions are 3% for staff and expenses plus 1% for the leaderboard; these are not personal tax rates.",
+    "registrationUrl": "https://irishpokertour.com/poker-festivals/ipt-final-2026/",
+    "scheduleUrl": "https://irishpokertour.com/poker-festivals/ipt-final-2026/",
+    "scheduleCoverage": "Three selected highlights only; other flights and events remain on the official schedule.",
+    "sourceIds": [
+      "ipt-final-2026-official",
+      "dublin-green-isle"
+    ],
+    "checkedAt": "2026-11-08T05:41:16.536580Z",
+    "updatedAt": "2026-11-08T05:41:16.536580Z",
+    "reviewNote": null,
+    "changes": [
+      {
+        "date": "2026-11-08T05:41:16.536580Z",
+        "text": "Added verified festival dates, venue and selected entry costs."
+      }
+    ],
+    "tournaments": [
+      {
+        "id": "main",
+        "slug": "main",
+        "name": "IPT Final Main Event",
+        "number": "main",
+        "game": "NLH",
+        "category": "main",
+        "buyIn": {
+          "amount": 200,
+          "currency": "EUR"
+        },
+        "fee": {
+          "amount": 30,
+          "currency": "EUR"
+        },
+        "guarantee": {
+          "amount": 200000,
+          "currency": "EUR"
+        },
+        "startingStack": null,
+        "levels": null,
+        "reentry": null,
+        "lateRegistration": null,
+        "endDate": "2027-01-04",
+        "sessions": [
+          {
+            "id": "main-start",
+            "label": "Selected opening flight",
+            "date": "2027-01-01",
+            "time": "18:00",
+            "kind": "entry"
+          }
+        ],
+        "sourceIds": [
+          "ipt-final-2026-official"
+        ]
+      },
+      {
+        "id": "mini",
+        "slug": "mini",
+        "name": "Mini Main",
+        "number": "mini",
+        "game": "NLH",
+        "category": "side",
+        "buyIn": {
+          "amount": 200,
+          "currency": "EUR"
+        },
+        "fee": {
+          "amount": 30,
+          "currency": "EUR"
+        },
+        "guarantee": {
+          "amount": 20000,
+          "currency": "EUR"
+        },
+        "startingStack": null,
+        "levels": null,
+        "reentry": null,
+        "lateRegistration": null,
+        "endDate": "2027-01-01",
+        "sessions": [
+          {
+            "id": "mini-start",
+            "label": "Selected opening flight",
+            "date": "2027-01-01",
+            "time": "14:00",
+            "kind": "entry"
+          }
+        ],
+        "sourceIds": [
+          "ipt-final-2026-official"
+        ]
+      },
+      {
+        "id": "freezeout",
+        "slug": "freezeout",
+        "name": "New Year’s Freezeout",
+        "number": "freezeout",
+        "game": "NLH",
+        "category": "side",
+        "buyIn": {
+          "amount": 150,
+          "currency": "EUR"
+        },
+        "fee": {
+          "amount": 25,
+          "currency": "EUR"
+        },
+        "guarantee": null,
+        "startingStack": null,
+        "levels": null,
+        "reentry": null,
+        "lateRegistration": null,
+        "endDate": null,
+        "sessions": [
+          {
+            "id": "freezeout-start",
+            "label": "Published start",
+            "date": "2027-01-01",
+            "time": "21:00",
+            "kind": "entry"
+          }
+        ],
+        "sourceIds": [
+          "ipt-final-2026-official"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "galway-winter-2026",
+    "slug": "galway-winter-festival-2026",
+    "name": "Galway Winter Festival 2026",
+    "tour": "Irish Poker Tour",
+    "destinationId": "ireland/galway",
+    "startDate": "2026-12-03",
+    "endDate": "2026-12-06",
+    "dateNote": "Whole festival 2026-12-03 to 2026-12-06. Selected highlights only.",
+    "timezone": "Europe/Dublin",
+    "venue": {
+      "name": "The Eglinton Casino",
+      "address": "Eglinton Court, Eglinton Street, Galway, H91 XF3X, Ireland",
+      "url": "https://irishpokertour.com/poker-venues/the-eglinton-casino/"
+    },
+    "status": "scheduled",
+    "description": "Four days at the Eglinton Casino with a EUR 200 Main Event and EUR 20,000 main guarantee. Selected NLH and Omaha entries range from EUR 150 to EUR 250.",
+    "registration": "Confirm admission and payment requirements with the organizer. Prize-pool deductions are 3% for staff and expenses plus 1% for the leaderboard; these are not personal tax rates.",
+    "registrationUrl": "https://irishpokertour.com/poker-festivals/galway-winter-festival-2026/",
+    "scheduleUrl": "https://irishpokertour.com/poker-festivals/galway-winter-festival-2026/",
+    "scheduleCoverage": "Three selected highlights only; other flights and events remain on the official schedule.",
+    "sourceIds": [
+      "galway-winter-2026-official",
+      "eglinton-venue"
+    ],
+    "checkedAt": "2026-11-08T05:41:16.536580Z",
+    "updatedAt": "2026-11-08T05:41:16.536580Z",
+    "reviewNote": null,
+    "changes": [
+      {
+        "date": "2026-11-08T05:41:16.536580Z",
+        "text": "Added verified festival dates, venue and selected entry costs."
+      }
+    ],
+    "tournaments": [
+      {
+        "id": "main",
+        "slug": "main",
+        "name": "Main Event",
+        "number": "main",
+        "game": "NLH",
+        "category": "main",
+        "buyIn": {
+          "amount": 200,
+          "currency": "EUR"
+        },
+        "fee": {
+          "amount": 30,
+          "currency": "EUR"
+        },
+        "guarantee": {
+          "amount": 20000,
+          "currency": "EUR"
+        },
+        "startingStack": null,
+        "levels": null,
+        "reentry": null,
+        "lateRegistration": null,
+        "endDate": "2026-12-06",
+        "sessions": [
+          {
+            "id": "main-start",
+            "label": "Selected opening flight",
+            "date": "2026-12-05",
+            "time": "13:00",
+            "kind": "entry"
+          }
+        ],
+        "sourceIds": [
+          "galway-winter-2026-official"
+        ]
+      },
+      {
+        "id": "eight-k",
+        "slug": "eight-k",
+        "name": "EUR 8k in a Day",
+        "number": "eight-k",
+        "game": "NLH",
+        "category": "side",
+        "buyIn": {
+          "amount": 150,
+          "currency": "EUR"
+        },
+        "fee": {
+          "amount": 25,
+          "currency": "EUR"
+        },
+        "guarantee": {
+          "amount": 8000,
+          "currency": "EUR"
+        },
+        "startingStack": null,
+        "levels": null,
+        "reentry": null,
+        "lateRegistration": null,
+        "endDate": null,
+        "sessions": [
+          {
+            "id": "eight-k-start",
+            "label": "Published start",
+            "date": "2026-12-03",
+            "time": "19:00",
+            "kind": "entry"
+          }
+        ],
+        "sourceIds": [
+          "galway-winter-2026-official"
+        ]
+      },
+      {
+        "id": "plo",
+        "slug": "plo",
+        "name": "PLO 8 Max 4 Card",
+        "number": "plo",
+        "game": "PLO",
+        "category": "side",
+        "buyIn": {
+          "amount": 250,
+          "currency": "EUR"
+        },
+        "fee": {
+          "amount": 30,
+          "currency": "EUR"
+        },
+        "guarantee": {
+          "amount": 5000,
+          "currency": "EUR"
+        },
+        "startingStack": null,
+        "levels": null,
+        "reentry": null,
+        "lateRegistration": null,
+        "endDate": null,
+        "sessions": [
+          {
+            "id": "plo-start",
+            "label": "Published start",
+            "date": "2026-12-03",
+            "time": "18:00",
+            "kind": "entry"
+          }
+        ],
+        "sourceIds": [
+          "galway-winter-2026-official"
+        ]
+      }
+    ]
   }
 ]

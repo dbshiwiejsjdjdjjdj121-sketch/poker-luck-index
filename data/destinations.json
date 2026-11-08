@@ -2550,7 +2550,7 @@
     "slug": "galway",
     "region": "Europe",
     "indexable": false,
-    "intro": "The Galmont Hotel & Spa hosts this Galway festival. Check transport and accommodation before committing to travel.",
+    "intro": "Check your festival venue: December’s Winter Festival is at the Eglinton Casino; the January Galway Poker Festival is at The Galmont Hotel & Spa.",
     "airport": {
       "title": "Airport choices",
       "detail": "The hotel lists Shannon, Knock and Dublin as airport options. Check current onward transport with the operator before booking.",
@@ -2568,7 +2568,7 @@
     "hotels": [
       {
         "title": "The Galmont Hotel & Spa",
-        "detail": "The host hotel offers rooms and an on-site car park. Check availability and booking terms directly; no festival room rate is confirmed here.",
+        "detail": "The Galmont hosts the January Galway Poker Festival and is an off-site option for the December Eglinton event. Check room availability and booking terms directly; no festival room rate is confirmed here.",
         "url": "https://www.thegalmont.com/",
         "sourceId": "galmont-hotel"
       }
@@ -2585,7 +2585,7 @@
       "text": "Personal tax treatment has not been verified. Organizer prize-pool deductions are separate from personal tax obligations.",
       "sourceIds": []
     },
-    "updatedAt": "2026-10-22T05:02:38.978705Z"
+    "updatedAt": "2026-11-08T05:41:16.536580Z"
   },
   {
     "id": "austria/seefeld",

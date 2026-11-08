@@ -2217,5 +2217,26 @@
     "url": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-letterkenny/services",
     "kind": "travel",
     "checkedAt": "2026-11-07T05:07:37.613620Z"
+  },
+  {
+    "id": "galway-winter-2026-official",
+    "title": "Galway Winter Festival 2026 official schedule",
+    "url": "https://irishpokertour.com/poker-festivals/galway-winter-festival-2026/",
+    "kind": "schedule",
+    "checkedAt": "2026-11-08T05:41:16.536580Z"
+  },
+  {
+    "id": "ipt-final-2026-official",
+    "title": "IPT Final 2026 — Dublin January 2027 official schedule",
+    "url": "https://irishpokertour.com/poker-festivals/ipt-final-2026/",
+    "kind": "schedule",
+    "checkedAt": "2026-11-08T05:41:16.536580Z"
+  },
+  {
+    "id": "eglinton-venue",
+    "title": "Eglinton Casino venue information",
+    "url": "https://irishpokertour.com/poker-venues/the-eglinton-casino/",
+    "kind": "organizer",
+    "checkedAt": "2026-11-08T05:41:16.536580Z"
   }
 ]
