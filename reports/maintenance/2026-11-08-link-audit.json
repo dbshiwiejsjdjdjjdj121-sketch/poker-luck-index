@@ -1,0 +1,240 @@
+{
+  "checked": 339,
+  "manualReview": [
+    {
+      "url": "https://help.ggpoker.co.uk/article/Weekly-Freeroll---Daily-Freeroll-Questions-UK",
+      "status": 200,
+      "result": "manual-review"
+    },
+    {
+      "url": "https://help.ggpoker.co.uk/article/Weekly-Freeroll---Weekly-Freeroll-Questions-UK",
+      "status": 200,
+      "result": "manual-review"
+    },
+    {
+      "url": "https://promos.skypoker.com/promotion?promoCode=POKSKYRWD120525",
+      "status": 403,
+      "result": "manual-review"
+    },
+    {
+      "url": "https://promos.skypoker.com/promotion?promoCode=POKSKYEXCL070525",
+      "status": 403,
+      "result": "manual-review"
+    },
+    {
+      "url": "https://www.worldpokertour.com/event/schedule/",
+      "status": 403,
+      "result": "manual-review"
+    },
+    {
+      "url": "https://www.grosvenorcasinos.com/poker/live-poker/gukpt",
+      "status": 403,
+      "result": "manual-review"
+    },
+    {
+      "url": "https://flyfrompti.com/",
+      "status": 403,
+      "result": "manual-review"
+    },
+    {
+      "url": "https://maltairport.com/",
+      "status": 403,
+      "result": "manual-review"
+    },
+    {
+      "url": "https://www.broward.org/airport/",
+      "status": 403,
+      "result": "manual-review"
+    },
+    {
+      "url": "https://www.worldpokertour.com/event/prime-wpt-prime-australia-championship-season-2026",
+      "status": 403,
+      "result": "manual-review"
+    },
+    {
+      "url": "https://www.worldpokertour.com/event/prime-wpt-prime-lodge-championship-season-2026",
+      "status": 403,
+      "result": "manual-review"
+    },
+    {
+      "url": "https://www.hilton.com/en/hotels/prghitw-hilton-prague-atrium/",
+      "status": 403,
+      "result": "manual-review"
+    },
+    {
+      "url": "https://www.hilton.com/en/hotels/omaeagi-hilton-garden-inn-omaha-east-council-bluffs/",
+      "status": 403,
+      "result": "manual-review"
+    },
+    {
+      "url": "https://www.wsop.com/tournaments/wsop-circuit-talking-stick/",
+      "status": 404,
+      "result": "unavailable"
+    },
+    {
+      "url": "https://www.worldpokertour.com/event/main-tour-wpt-australia-championship-season-2026",
+      "status": 403,
+      "result": "manual-review"
+    },
+    {
+      "url": "https://www.worldpokertour.com/event/main-tour-wpt-bestbet-scramble-championship-season-2026/details",
+      "status": 403,
+      "result": "manual-review"
+    },
+    {
+      "url": "https://www.hilton.com/en/hotels/ppmpbhx-hampton-fort-lauderdale-pompano-beach/",
+      "status": null,
+      "result": "unavailable"
+    },
+    {
+      "url": "https://www.worldpokertour.com/article/world-poker-tour-returns-to-the-venetian-resort-las-vegas-with-2-million-guaranteed-championship-event",
+      "status": 403,
+      "result": "manual-review"
+    },
+    {
+      "url": "https://www.worldpokertour.com/article/wpt-world-championship-at-wynn-las-vegas-set-for-season-24-finale-with-over-85-events-and-20m-in-gte",
+      "status": 403,
+      "result": "manual-review"
+    },
+    {
+      "url": "https://www.worldpokertour.com/event/main-tour-wpt-world-championship-at-wynn-las-vegas-season-2026",
+      "status": 403,
+      "result": "manual-review"
+    },
+    {
+      "url": "https://www.worldpokertour.com/event/main-tour-wpt-australia-championship-season-2026/details",
+      "status": 403,
+      "result": "manual-review"
+    },
+    {
+      "url": "https://tritonpokerseries.com/en-US/events/Triton_SHRS_Jeju_II_S5",
+      "status": null,
+      "result": "unavailable"
+    },
+    {
+      "url": "https://www.grosvenorcasinos.com/local-casinos/leeds-westgate",
+      "status": 403,
+      "result": "manual-review"
+    },
+    {
+      "url": "https://www.hilton.com/en-gb/hotels/lbaccdi-doubletree-leeds-city-centre/",
+      "status": 403,
+      "result": "manual-review"
+    },
+    {
+      "url": "https://www.grosvenorcasinos.com/local-casinos/blackpool",
+      "status": 403,
+      "result": "manual-review"
+    },
+    {
+      "url": "https://www.hilton.com/en-gb/hotels/blkplhx-hampton-blackpool/",
+      "status": 403,
+      "result": "manual-review"
+    },
+    {
+      "url": "https://www.grosvenorcasinos.com/local-casinos/london-the-victoria",
+      "status": 403,
+      "result": "manual-review"
+    },
+    {
+      "url": "https://www.hilton.com/en/hotels/lonmetw-hilton-london-metropole/",
+      "status": 403,
+      "result": "manual-review"
+    },
+    {
+      "url": "https://www.citycenter-rosario.com.ar/es",
+      "status": 200,
+      "result": "manual-review"
+    },
+    {
+      "url": "https://www.hyatt.com/hyatt-regency/en-US/lhrrs-hyatt-regency-london-stratford/",
+      "status": 429,
+      "result": "manual-review"
+    },
+    {
+      "url": "https://www.worldpokertour.com/article/wpt-returns-to-the-commerce-casino-hotel-for-the-wpt-lapc-championship-in-season-25",
+      "status": 403,
+      "result": "manual-review"
+    },
+    {
+      "url": "https://www.grosvenorcasinos.com/local-casinos/reading-south",
+      "status": 403,
+      "result": "manual-review"
+    },
+    {
+      "url": "https://www.gentingcasinos.co.uk/casinos/genting-casino-stratford/",
+      "status": null,
+      "result": "unavailable"
+    },
+    {
+      "url": "https://www.hilton.com/en/hotels/tllhihi-hilton-tallinn-park/",
+      "status": 403,
+      "result": "manual-review"
+    },
+    {
+      "url": "https://www.bts.aero/en/",
+      "status": 403,
+      "result": "manual-review"
+    },
+    {
+      "url": "https://tritonpokerseries.com/en-US/events/Triton_ONE_N.Cyprus_2026",
+      "status": null,
+      "result": "unavailable"
+    },
+    {
+      "url": "https://www.glasgowairport.com/to-and-from/bus/",
+      "status": 403,
+      "result": "manual-review"
+    },
+    {
+      "url": "https://www.worldpokertour.com/event/special-events-special-event-wpt-prime-taiwan-season-2027",
+      "status": 403,
+      "result": "manual-review"
+    },
+    {
+      "url": "https://www.worldpokertour.com/article/special-event-presented-by-pokertalk-wpt-prime-taiwan-returns-to-ctp-in-january-2027",
+      "status": 403,
+      "result": "manual-review"
+    },
+    {
+      "url": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-letterkenny",
+      "status": 403,
+      "result": "manual-review"
+    },
+    {
+      "url": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-letterkenny/contact",
+      "status": 403,
+      "result": "manual-review"
+    },
+    {
+      "url": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-letterkenny/services",
+      "status": 403,
+      "result": "manual-review"
+    },
+    {
+      "url": "https://www.caesars.com/caesars-virginia",
+      "status": 403,
+      "result": "manual-review"
+    },
+    {
+      "url": "https://www.chamadaprestige.com/",
+      "status": 403,
+      "result": "manual-review"
+    },
+    {
+      "url": "https://www.caesars.com/horseshoe-council-bluffs",
+      "status": null,
+      "result": "unavailable"
+    },
+    {
+      "url": "https://www.caesars.com/harrahs-pompano-beach",
+      "status": null,
+      "result": "unavailable"
+    },
+    {
+      "url": "https://www.caesars.com/caesars-republic-lake-tahoe",
+      "status": null,
+      "result": "unavailable"
+    }
+  ]
+}
