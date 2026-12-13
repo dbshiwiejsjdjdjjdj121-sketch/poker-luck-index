@@ -74,6 +74,7 @@ export function validateGuide(input: unknown, now = new Date()): string[] {
       try{new Intl.DateTimeFormat("en",{timeZone:f.timezone}).format(now)}catch{errors.push("Invalid timezone "+label)}
       check(["scheduled","postponed","cancelled"].includes(f.status),"Invalid status "+label);
       check(url(f.scheduleUrl)&&url(f.registrationUrl)&&(!f.venue.url||url(f.venue.url)),"Invalid official link "+label);
+      if (f.scheduleKind !== undefined) check(f.scheduleKind === "reschedule-notice" && !!f.dateNote && /\.pdf$/i.test(f.scheduleUrl), "Invalid rescheduling notice "+label);
       refs(f.sourceIds,label);
       check(timestamp(f.checkedAt)&&timestamp(f.updatedAt),"Invalid timestamp "+label);
       check(f.sourceIds.some(id=>Date.parse(sourceMap.get(id)?.checkedAt || "")>=Date.parse(f.checkedAt)),"Check date must match a successfully read festival source "+label);
@@ -135,6 +136,7 @@ export function validateFreerolls(input: unknown, sources: Source[], now = new D
         check(validDate(s.date) && (s.time === null || /^([01]\d|2[0-3]):[0-5]\d$/.test(s.time)), "Invalid freeroll slot date/time " + f.id);
         check(f.schedule.endDate === null || s.date <= f.schedule.endDate, "Freeroll slot after end date " + f.id);
         new Intl.DateTimeFormat("en", {timeZone:s.timezone}).format(now);
+        if (s.usState !== undefined) check(f.market.countries.includes("US") && f.market.usStates.includes(s.usState), "Unlisted state for freeroll slot " + f.id);
         check(f.sourceIds.includes(s.sourceId), "Unknown freeroll slot source " + f.id);
       }
     } catch { errors.push("Malformed freeroll " + (f?.id || "record")); }

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { freerolls } from "@/lib/freeroll-data";
-import { filterFreerolls, listedStates, parseFreerollFilters } from "@/lib/freerolls";
+import { FreerollForm } from "@/components/freeroll-filters";
+import { availableSlots, countryNames, filterFreerolls, freerollEnded, listedStates, parseFreerollFilters, rankedGuides, searchState } from "@/lib/freerolls";
 import { pageMeta, SITE_URL } from "@/lib/site";
 import { serializeJsonLd } from "@/lib/guide-utils";
 import { FreerollCard } from "@/components/freeroll-card";
@@ -11,15 +12,62 @@ export const revalidate=900;
 type Props={searchParams:Promise<Record<string,string|string[]|undefined>>};
 export async function generateMetadata({searchParams}:Props){const q=await searchParams;return pageMeta("Poker freerolls: US & UK entry guide","Compare US live free poker by state and UK online freeroll conditions. Filter published starts, check prizes and eligibility, then follow official rules.","/freerolls",Object.keys(parseFreerollFilters(q)).length>0);}
 export default async function Freerolls({searchParams}:Props){
- const raw=await searchParams;const filters=parseFreerollFilters(raw);
- const items=filterFreerolls(freerolls,filters);
- return <main id="main" className="container page"><Breadcrumbs items={[{label:"Freerolls"}]}/><div className="fr-heading"><p className="eyebrow">FREE ENTRY. CLEAR CONDITIONS.</p><h1>Poker freerolls.<br/><em>Know before you enter.</em></h1><p className="lead">Compare online poker freerolls and selected live free-entry games. Filter by country, deposit requirements and confirmed starts, then open a guide for prizes, entry rules and official links.</p></div>
- <div className="fr-quick-links"><Link href="/freerolls?country=US">US live poker guides ↗</Link><Link href="/freerolls?country=GB">UK freeroll guides ↗</Link><Link href="/freerolls?when=week">Verified starts this week ↗</Link></div>
- <form id="filters" className="fr-filters" action="/freerolls" key={JSON.stringify(filters)}><label>Search<input name="q" defaultValue={filters.q} placeholder="Brand, program or city"/></label><label>Format<select name="mode" defaultValue={filters.mode||""}><option value="">All formats</option><option value="online">Online</option><option value="live">Live / local</option></select></label><label>Eligible country<select name="country" defaultValue={filters.country||""}><option value="">All listed markets</option><option value="US">United States</option><option value="GB">United Kingdom</option><option value="FR">France</option></select></label><label>US state<select name="state" defaultValue={filters.state||""}><option value="">All listed states</option>{listedStates(freerolls).map(s=><option key={s.code} value={s.code}>{s.name}</option>)}</select></label><label>Entry<select name="entry" defaultValue={filters.entry||""}><option value="">All conditions</option><option value="no-deposit">No deposit confirmed</option></select></label><label>Published starts<select name="when" defaultValue={filters.when||""}><option value="">Programs & dated starts</option><option value="today">Today, venue local time</option><option value="week">Next 7 local calendar days</option></select></label><button className="button" type="submit">Apply filters</button><Link className="text-link" href="/freerolls">Clear filters</Link></form>
- <p className="fr-coverage">{items.length} matching guide{items.length===1?"":"s"} in our initial coverage. Country labels describe the specific sourced program, not universal availability. “Today” and “Next 7 days” include only dated starts we have checked within 48 hours; recurring lobby-only programs are excluded.</p>
- {items.length?<div className="fr-grid">{items.map(f=><FreerollCard key={f.id} item={f}/>)}</div>:<div className="empty-state"><h2>No verified matches for these filters</h2><p>That does not mean no freerolls exist. Our coverage is limited to the official information we can verify.</p><Link className="button" href="/freerolls">Clear filters</Link></div>}
- {!Object.values(filters).some(Boolean)&&<div className="fr-market-guides"><FreerollMarketGuide country="US"/><FreerollMarketGuide country="GB"/></div>}
- <FreerollQuestions />
+ const filters = parseFreerollFilters(await searchParams);
+ const now = new Date();
+ const all = filterFreerolls(freerolls, {}, now);
+ const countries = Object.entries(countryNames).filter(([code]) =>
+   all.some(f => f.market.countries.includes(code))).map(([code,name]) => ({code,name}));
+ const state = searchState(filters);
+ const items = rankedGuides(filterFreerolls(all, filters, now), now, state);
+ const archived = freerolls.filter(f => freerollEnded(f, now));
+ const active = Object.keys(filters).length > 0;
+ const params = new URLSearchParams(filters);
+ params.delete("when");
+ const alternatives = filters.when ? filterFreerolls(all, {...filters, when: undefined}, now) : [];
+ const count = items.reduce((n, f) => n + availableSlots(f, filters.when, now, state).length, 0);
+ const period = filters.when === "today" ? "today" : "in the next 7 days";
+ const summary = [
+   filters.q && `“${filters.q}”`, countries.find(c => c.code === filters.country)?.name,
+   filters.state, filters.mode, filters.entry && "no deposit", filters.when && period
+ ].filter(Boolean).join(" · ");
+ return <main id="main" className="container page directory">
+   <Breadcrumbs items={[{label:"Freerolls"}]}/>
+   <header className="fr-heading">
+     <h1>Poker freerolls</h1>
+     <p className="lead">Compare US live games by state and online offers by country. Check tickets, spending rules and prizes before you play.</p>
+   </header>
+   <FreerollForm key={JSON.stringify(filters)} filters={filters} countries={countries} states={listedStates(all, now)}/>
+   <section id="results" aria-label="Freeroll guides" tabIndex={-1}>
+     <div className="guide-tally">
+       <div><h2>{items.length} {items.length === 1 ? "guide" : "guides"}{summary && <span> · {summary}</span>}</h2>
+         <p>{count ? `${count} published start${count === 1 ? "" : "s"}` : "No verified starts"} {period} · venue local time</p>
+       </div>
+       {active ? <a href="#filters">Edit filters ↑</a> : count > 0 && <Link href="/freerolls?when=week#results">View starts ↗</Link>}
+     </div>
+     {filters.entry && <p className="notice">A no-deposit route can still require a ticket, qualifying play or a venue purchase. Check the latest rules in each guide.</p>}
+     {items.length ? <div className="fr-grid">{items.map(f =>
+       <FreerollCard key={f.id} item={f} now={now} when={filters.when} state={state}/>
+     )}</div> : <div className="empty-state">
+       <h2>No verified matches for these filters</h2>
+       <p>{filters.when
+         ? "We only show dated starts checked within 48 hours. Check official calendars for changes or recurring games."
+         : "Try another format or a wider area. Coverage is limited to programs with published eligibility."}</p>
+       {alternatives.length > 0 ? <Link className="button" href={`/freerolls${params.size ? "?" + params : ""}#results`}>
+         Remove date filter · {alternatives.length} {alternatives.length === 1 ? "guide" : "guides"}
+       </Link> : filters.country === "US" && filters.mode === "online" ?
+         <Link className="button" href="/freerolls?country=US&mode=live#results">Explore US live games</Link>
+         : <Link className="button" href="/freerolls">Clear filters</Link>}
+     </div>}
+   </section>
+   <p className="fr-coverage">Dated starts are checked within 48 hours. Recurring programs without confirmed dates stay in the directory. Always confirm eligibility and seat availability with the organizer.</p>
+   {!active && <>
+     <div className="fr-market-guides"><FreerollMarketGuide country="US"/><FreerollMarketGuide country="GB"/></div>
+     {archived.length > 0 && <section className="guide-archive">
+       <h2>Past freerolls</h2><p>These offers have ended. Entry rules and prizes are for reference only.</p>
+       {archived.map(f => <Link key={f.id} href={`/freerolls/${f.slug}`}>{f.title} ↗</Link>)}
+     </section>}
+   </>}
+   <FreerollQuestions />
  <script type="application/ld+json" dangerouslySetInnerHTML={{__html:serializeJsonLd({"@context":"https://schema.org","@type":"CollectionPage",name:"Poker freerolls & entry requirements",url:SITE_URL+"/freerolls",mainEntity:{"@type":"ItemList",itemListElement:items.map((f,i)=>({"@type":"ListItem",position:i+1,name:f.title,url:SITE_URL+"/freerolls/"+f.slug}))}})}}/>
  </main>;
 }

@@ -16,8 +16,8 @@ export function FestivalCard({ festival }: { festival: Festival }) { return <Fes
 export function FestivalGrid({ items }: { items: Festival[] }) {
   return items.length ? <div className="festival-grid">{items.map(f => <FestivalCard key={f.id} festival={f} />)}</div> : <div className="empty-state"><span>♧</span><h2>No matching festivals</h2><p>Try a wider date range, another currency or a different destination.</p><Link className="button" href="/tournaments">Clear filters</Link></div>;
 }
-export function DestinationCard({ destination: d, count }: { destination: Destination; count: number }) {
-  return <Link className="destination-card" href={`/destinations/${d.id}`}><span className="destination-code">{d.countryCode}</span><span className="eyebrow">{d.region}</span><h3>{d.city}</h3><p>{d.country}</p><div><span>{count} listed festival{count === 1 ? "" : "s"}</span><span>Explore ↗</span></div></Link>;
+export function DestinationCard({ destination: d, count, past }: { destination: Destination; count: number; past?: number }) {
+  return <Link className="destination-card" href={`/destinations/${d.id}`}><span className="destination-code">{d.countryCode}</span><span className="eyebrow">{d.region}</span><h3>{d.city}</h3><p>{d.country}</p><div><span>{past === undefined ? `${count} listed festival${count === 1 ? "" : "s"}` : `${count} current or upcoming · ${past} past`}</span><span>Explore ↗</span></div></Link>;
 }
 export function SourceList({ ids }: { ids: string[] }) {
   return <ul className="source-list">{sourcesFor(ids).map(s => <li key={s.id}><ExternalLink href={s.url}>{s.title}</ExternalLink><small>Checked {formatDate(s.checkedAt.slice(0,10), true)}</small></li>)}</ul>;

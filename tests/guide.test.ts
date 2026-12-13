@@ -60,3 +60,22 @@ test("public auth errors hide provider details and reject markup in email",()=>{
 });
 
 test("reversed date interval has no matches",()=>assert.equal(filterFestivals([sample],{from:"2026-09-10",to:"2026-09-05"},{},now).length,0));
+
+test("tracking parameters and unchanged default festival forms are indexable",async () => {
+  const {parseFestivalFilters} = await import("../src/lib/guide-utils");
+  assert.deepEqual(parseFestivalFilters({utm_source:"guide",q:" ",status:"upcoming",min:"10"}),{});
+  assert.deepEqual(parseFestivalFilters({status:"ended",q:"  Wynn ",utm_source:"guide"}),{status:"ended",q:"Wynn"});
+});
+
+test("destinations separate current stops from past editions by the full local series date",async () => {
+  const {destinationFestivals} = await import("../src/lib/guide-utils");
+  const {festivals} = await import("../src/lib/guide-data");
+  const f = {...festivals[0],timezone:"America/Los_Angeles",startDate:"2026-12-01",endDate:"2026-12-13",status:"scheduled" as const};
+  const older={...f,id:"old",endDate:"2026-12-03"};
+  const newer={...f,id:"recent",endDate:"2026-12-09"};
+  const other={...f,id:"change",status:"postponed" as const};
+  const result = destinationFestivals([older,f,newer,other],new Date("2026-12-14T05:30:00Z"));
+  assert.deepEqual(result.current,[f]);
+  assert.deepEqual(result.archive,[newer,older]);
+  assert.deepEqual(result.other,[other]);
+});

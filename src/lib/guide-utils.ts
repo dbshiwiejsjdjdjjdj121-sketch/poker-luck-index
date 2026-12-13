@@ -60,6 +60,33 @@ export function matchesTournament(t: Tournament, filters: Filters, nowDate?: str
   }
   return true;
 }
+export function parseFestivalFilters(raw: Record<string, string | string[] | undefined>) {
+  const filters: Filters = {};
+  for (const key of ["q","from","to","country","city","brand","tour","game","currency","min","max","status"] as const) {
+    const value = raw[key];
+    if (typeof value === "string" && value.trim()) filters[key] = value.trim();
+  }
+  if (filters.status === "upcoming") delete filters.status;
+  if (!filters.currency) {
+    delete filters.min;
+    delete filters.max;
+  }
+  return filters;
+}
+
+export function destinationFestivals(items: Festival[], now = new Date()) {
+  const current: Festival[] = [], archive: Festival[] = [], other: Festival[] = [];
+  for (const f of items) {
+    const status = statusOf(f, now);
+    if (status === "ended") archive.push(f);
+    else if (status === "upcoming" || status === "ongoing") current.push(f);
+    else other.push(f);
+  }
+  current.sort((a,b) => a.startDate.localeCompare(b.startDate));
+  archive.sort((a,b) => b.endDate.localeCompare(a.endDate));
+  return {current,archive,other};
+}
+
 export function filterFestivals(festivals: Festival[], filters: Filters, cityNames: Record<string, string>, now = new Date()) {
   if (filters.from && filters.to && filters.from > filters.to) return [];
   return festivals.filter(f => {

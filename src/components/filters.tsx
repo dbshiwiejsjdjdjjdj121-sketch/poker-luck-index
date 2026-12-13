@@ -7,7 +7,7 @@ export function FilterForm({ filters, countries, cities, tours, games, currencie
   const [currency,setCurrency] = useState(filters.currency || "");
   const [brand,setBrand] = useState(filters.brand || ""), [series,setSeries] = useState(filters.tour || "");
   const seriesOptions=brand?(tourFamily(brand)?.series||[]):[...new Set([...tours,...tourFamilies.flatMap(t=>t.series)])].sort();
-  return <form className="filter-panel" action="/tournaments">
+  return <form className="filter-panel" action="/tournaments#results">
     <div className="filter-grid"><label className="filter-search">Search<input type="search" name="q" placeholder="Festival, city or venue" defaultValue={filters.q} /></label>
     <label>From<input type="date" name="from" defaultValue={filters.from}/></label><label>To<input type="date" name="to" defaultValue={filters.to}/></label>
     <label>Country<select name="country" defaultValue={filters.country}><option value="">All countries</option>{countries.map(([v,l])=><option key={v} value={v}>{l}</option>)}</select></label>

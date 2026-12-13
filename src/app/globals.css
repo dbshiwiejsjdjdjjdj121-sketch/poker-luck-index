@@ -40,3 +40,108 @@
 
 .fr-market{padding:30px 0;border-top:1px solid var(--line);scroll-margin-top:125px}.fr-market-heading{display:flex;justify-content:space-between;align-items:center;gap:20px}.fr-market h2{font-size:30px;margin:12px 0}.fr-market>p{max-width:850px;font-size:14px;color:var(--muted);line-height:1.8}.fr-market .fr-grid{margin-top:24px}.fr-market-comparison{list-style:none;padding:0;display:grid;gap:16px;margin-top:24px}.fr-market-comparison li{padding:20px;border:1px solid var(--line);border-radius:6px;background:var(--panel);overflow-wrap:anywhere}.fr-market-comparison a{color:var(--gold);line-height:1.6}.fr-market-comparison p{margin:10px 0;font-size:13px;line-height:1.8;color:var(--muted)}.fr-market-comparison small{color:var(--muted);line-height:1.8}.fr-market-guides{margin-top:36px}.fr-related .fr-quick-links{margin-top:18px}.fr-market .fr-quick-links{margin-block:20px}.fr-market .fr-quick-links a{min-height:36px;display:inline-flex;align-items:center}.fr-market-heading .text-link{white-space:normal}
 @media(max-width:760px){.fr-market-heading{align-items:flex-start;flex-direction:column;gap:8px}.fr-market h2{font-size:26px}.fr-market-heading .text-link{padding-bottom:10px}.fr-market-comparison li{padding:18px}.fr-market .fr-quick-links{gap:4px 16px}}
+
+/* Discovery and results */
+.directory .fr-heading,.calendar .page-heading { margin: 0 0 22px }
+.directory .fr-heading h1,.calendar .page-heading h1 { margin: 0 0 10px; font-size: clamp(32px,4.5vw,58px) }
+.directory .lead,.calendar .page-heading>p:last-child { margin-top: 0; line-height: 1.5; font-size: 15px }
+.directory .fr-filters { grid-template-columns: 1.5fr 1fr 1fr auto; gap: 10px 16px; padding: 18px 20px 8px }
+.directory .fr-filters label { min-width: 0; gap: 6px; font-size: 12px }
+.directory .fr-filters select:disabled { opacity: .5 }
+.fr-actions,.guide-tally,.next-start,.quick-periods,.filter-summary { display:flex; align-items:center; gap:16px }
+.fr-actions { grid-column:4; grid-row:1 }
+.fr-actions .button { min-height:44px }
+.fr-advanced { grid-column:1/-1 }
+.fr-advanced>div { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; padding:6px 0 14px }
+.fr-advanced summary,.calendar-filters summary,.state-list summary { color:var(--gold); cursor:pointer; font-size:13px; padding:12px 0; min-height:44px }
+.guide-tally { justify-content:space-between; margin:24px 0 16px }
+.guide-tally h2 { font-size:21px; overflow-wrap:anywhere }
+.guide-tally h2 span { color:var(--gold); font-size:16px }
+.guide-tally p,.guide-archive p,.festival-note { font-size:13px; line-height:1.5; color:var(--muted); margin:6px 0 }
+.guide-tally a,.guide-archive a,.filter-summary a { font-size:13px; color:var(--gold); flex:none; display:block; padding:12px 0 }
+.next-start { font-size:13px; line-height:1.5; color:var(--green); background:#86c8ac0c; border-left:2px solid currentColor; padding:10px 12px; margin-top:14px; justify-content:space-between }
+.next-start strong { white-space:nowrap; font-size:12px }
+.guide-archive,.destination-section { padding-block:24px; border-top:1px solid var(--line) }
+.guide-archive h2,.destination-section h2 { font-size:clamp(23px,3vw,34px); margin-bottom:16px }
+.fr-first-section { padding-top:0 }
+.fr-first-section .fr-market:first-child { padding-top:24px }
+.fr-market .state-list .fr-quick-links { margin:2px 0 12px }
+.calendar .tour-picker { margin-bottom:12px }
+.calendar .tour-picker-heading { align-items:center; margin-bottom:6px }
+.calendar .tour-choice { min-height:60px; padding:9px 12px; gap:3px }
+.calendar .more-tours { margin:6px 0 }
+.calendar .tour-count-note { margin:4px 0; font-size:11px }
+.calendar-filters { background:var(--panel); border:1px solid #344158; border-radius:5px }
+.calendar-filters summary { padding-inline:16px }
+.calendar-filters .filter-panel { margin-bottom:0; border:0 }
+.quick-periods,.filter-summary { flex-wrap:wrap; gap:4px 18px; margin:10px 0 16px; font-size:13px }
+.quick-periods a { padding:10px 0; color:var(--muted) }
+.quick-periods a:hover,.quick-periods a[aria-current] { color:var(--gold); text-decoration:underline; text-underline-offset:5px }
+.filter-summary span { overflow-wrap:anywhere; color:var(--muted) }
+#results,#filters,.destination-section { scroll-margin-top:24px }
+@media(max-width:1000px) {
+ .directory .fr-filters { grid-template-columns:repeat(2,minmax(0,1fr)); padding:14px; gap:10px }
+ .directory .fr-filters .fr-search,.fr-actions { grid-column:1/-1; grid-row:auto }
+ .directory .fr-filters>label:last-of-type { grid-column:auto }
+ .fr-actions .button { flex:1 }
+ .fr-advanced>div { grid-template-columns:1fr }
+}
+@media(max-width:760px) {
+ .directory.page,.calendar.page { padding-top:18px }
+ .directory .breadcrumbs { margin-bottom:12px }
+ .directory .fr-heading,.calendar .page-heading { margin-bottom:14px }
+ .directory .lead,.calendar .page-heading>p:last-child { font-size:14px }
+ .directory .fr-filters { gap:8px 10px; padding:12px }
+ .directory .fr-filters label { gap:4px }
+ .directory .fr-filters select { padding-inline:5px }
+ .guide-tally { margin:18px 0 12px; gap:10px }
+ .guide-tally p { font-size:12px }
+ .freeroll-card { min-width:0; padding:18px }
+ .fr-hero { padding-block:22px }
+ .fr-hero h1 { font-size:clamp(30px,8.8vw,39px); margin-block:12px }
+ .fr-hero .hero-description { margin:0; font-size:14px; line-height:1.5 }
+ .fr-hero .hero-search { margin-top:16px; padding:6px }
+ .fr-hero .hero-search label { padding:4px 8px }
+ .fr-hero .fr-quick-links { margin-top:10px; gap:0 14px }
+ .fr-hero .fr-quick-links a { font-size:12px; padding:9px 0 }
+ .fr-hero-note { margin-top:6px; font-size:12px }
+ .fr-first-section .fr-market:first-child { padding-top:18px }
+ .fr-market .fr-market-heading { gap:4px }
+ .fr-market .fr-market-heading h2 { font-size:24px; margin-top:6px }
+ .fr-market>p { margin-block:6px; font-size:13px; line-height:1.5 }
+ .fr-market .fr-grid { margin-top:10px }
+ .calendar .tour-choices { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:6px }
+ .calendar .tour-choice { min-width:0; min-height:52px; padding:7px 9px; overflow-wrap:anywhere }
+ .calendar .tour-choice strong { font-size:14px }
+ .calendar .more-tours summary span { display:none }
+ .quick-periods { gap:0 12px; font-size:12px; margin-block:6px 12px }
+ .calendar .results-heading { margin-bottom:10px }
+ .calendar .filter-grid input,.calendar .filter-grid select { min-width:0; font-size:16px }
+}
+
+.fr-hero-panel h2 { margin-top:10px }
+.fr-hero-panel ul { margin:16px 0 }
+.fr-hero-panel li { padding:0 }
+.fr-hero-panel li a { display:grid; gap:4px; padding:12px 0 }
+.fr-hero-panel li a:hover strong { color:var(--gold) }
+.fr-hero-panel li a span,.fr-hero-panel li a small { font-size:12px }
+.fr-hero-panel li a small { color:var(--muted) }
+.fr-hero-panel li strong { font-size:16px; font-weight:500; color:var(--text) }
+.fr-hero-panel { align-self:center }
+@media(min-width:761px) {
+ .fr-hero { padding-block:42px }
+ .fr-hero-panel { padding:24px }
+ .fr-hero .hero-search input { font-size:15px }
+ .fr-hero .fr-quick-links,.fr-hero-note { font-size:13px }
+ .fr-hero h1 { font-size:clamp(40px,4.2vw,62px); margin:16px 0 }
+ .fr-hero .hero-description { margin-top:12px }
+}
+@media(max-width:760px) {
+ .fr-hero .hero-search { flex-flow:row nowrap; align-items:stretch }
+ .fr-hero .hero-search .button { width:auto; margin:0; padding-inline:10px }
+ .fr-hero .hero-search input { padding-block:5px }
+ .fr-hero .hero-search label span { font-size:9px }
+ .fr-first-section .fr-market .fr-market-heading a { padding-block:5px }
+ .fr-first-section .fr-market .fr-grid { margin-top:6px }
+ .fr-hero { padding-bottom:14px }
+}

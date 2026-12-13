@@ -82,3 +82,41 @@ test("empty forms and tracking parameters preserve the full indexable directory"
  assert.deepEqual(parseFreerollFilters({country:"GB",q:"  poker  ",utm_source:"newsletter"}),{q:"poker",country:"GB"});
  assert.deepEqual(parseFreerollFilters({country:["GB","US"]}),{});
 });
+
+test("exact state or country searches use structured eligibility, including multi-state leagues", () => {
+  const ids = (q: string) => filterFreerolls(items, {q}, now).map(f=>f.id);
+  for (const {code,name} of listedStates(items, now)) {
+    const expected = filterFreerolls(items, {country:"US",state:code}, now).map(f=>f.id);
+    assert.deepEqual(ids(code.toLowerCase()), expected);
+    assert.deepEqual(ids(" " + name.toUpperCase().replace(" ", "  ") + " "), expected);
+  }
+  assert.ok(ids("Michigan").includes("world-tavern-poker-live"));
+  assert.ok(ids("MN").includes("free-poker-network-live"));
+  assert.deepEqual(ids("Ireland"),filterFreerolls(items,{country:"IE"},now).map(f=>f.id));
+  assert.equal(filterFreerolls(items,{country:"GB",q:"Michigan"},now).length,0);
+  assert.deepEqual(parseFreerollFilters({country:"gb",state:"NY",when:"never"}),{country:"GB"});
+  assert.deepEqual(parseFreerollFilters({state:"mn",when:"week"}),{state:"MN",when:"week"});
+  assert.ok(ids("GGPoker UK").includes("ggpoker-uk-freerolls"));
+});
+
+test("dated cards expire at the same 48-hour boundary as search", async () => {
+  const {rankedGuides} = await import("../src/lib/freerolls");
+  const f = fixture(), other = {...fixture(),id:"other",title:"ABC"};
+  f.checkedAt="2026-09-14T10:00:00Z";
+  f.schedule.slots=[{id:"s",label:"Venue",date:"2026-09-16",time:"12:00",timezone:"Etc/UTC",sourceId:f.sourceIds[0]}];
+  assert.equal(rankedGuides([other,f],now)[0].id,f.id);
+  assert.equal(filterFreerolls([f],{when:"today"},now).length,1);
+  const later = new Date(now.getTime()+1);
+  assert.equal(filterFreerolls([f],{when:"today"},later).length,0);
+  assert.equal(rankedGuides([f,other],later)[0].id,other.id);
+});
+
+test("a dated venue cannot supply a start in a different state covered by the league", () => {
+  const f=fixture();
+  f.market={countries:["US"],usStates:["NJ","PA"],note:"Local rules",label:"Local"};
+  f.schedule.slots=[{id:"s",label:"Venue",usState:"PA",date:"2026-09-16",time:"15:00",timezone:"America/New_York",sourceId:f.sourceIds[0]}];
+  assert.equal(filterFreerolls([f],{q:"New Jersey",when:"week"},now).length,0);
+  assert.equal(filterFreerolls([f],{state:"NJ",when:"today"},now).length,0);
+  assert.equal(filterFreerolls([f],{q:"PA",when:"today"},now).length,1);
+  assert.equal(filterFreerolls([f],{state:"NJ"},now).length,1);
+});

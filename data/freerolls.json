@@ -65,7 +65,7 @@
       "freeroll-stars-fr",
       "freeroll-stars-help"
     ],
-    "checkedAt": "2026-10-02T05:22:15Z",
+    "checkedAt": "2026-12-13T15:22:14Z",
     "updatedAt": "2026-09-16T03:54:20Z",
     "reviewNote": null
   },
@@ -135,7 +135,7 @@
       "freeroll-party-offer",
       "freeroll-party-help"
     ],
-    "checkedAt": "2026-10-02T05:22:15Z",
+    "checkedAt": "2026-12-13T15:34:09Z",
     "updatedAt": "2026-09-16T03:54:20Z",
     "reviewNote": null
   },
@@ -205,7 +205,7 @@
       "freeroll-888-offer",
       "freeroll-888-terms"
     ],
-    "checkedAt": "2026-10-03T05:10:54Z",
+    "checkedAt": "2026-12-13T15:22:15Z",
     "updatedAt": "2026-09-16T03:54:20Z",
     "reviewNote": null
   },
@@ -244,7 +244,7 @@
       "details": "Nightly prizes vary by venue. The prize page describes venue credit for top finishers. The schedule separately labels selected cash-prize nights; no fixed payout is assumed here."
     },
     "schedule": {
-      "text": "Selected official dated starts are verified through November 13, 2026. Times are Atlanta local time. The October 2 Neighbor’s Pub listing appears twice, including a qualifiers-only final, so that ambiguous start remains omitted. Check the organizer for venue notices and eligibility.",
+      "text": "Selected Atlanta starts from December 13 to 30, 2026 are listed in venue time. Check the organizer for changes before travelling.",
       "endDate": null,
       "slots": [
         {
@@ -1030,6 +1030,238 @@
           "label": "Neighbor’s Pub",
           "timezone": "America/New_York",
           "sourceId": "freeroll-atlanta-schedule"
+        },
+        {
+          "id": "freeroll-atlanta-2026-12-13-1300-the-independent",
+          "date": "2026-12-13",
+          "time": "13:00",
+          "label": "The Independent",
+          "timezone": "America/New_York",
+          "sourceId": "freeroll-atlanta-schedule"
+        },
+        {
+          "id": "freeroll-atlanta-2026-12-13-1600-milltown-arms-tavern",
+          "date": "2026-12-13",
+          "time": "16:00",
+          "label": "Milltown Arms Tavern",
+          "timezone": "America/New_York",
+          "sourceId": "freeroll-atlanta-schedule"
+        },
+        {
+          "id": "freeroll-atlanta-2026-12-13-1900-little-5-pub",
+          "date": "2026-12-13",
+          "time": "19:00",
+          "label": "Little 5 Pub",
+          "timezone": "America/New_York",
+          "sourceId": "freeroll-atlanta-schedule"
+        },
+        {
+          "id": "freeroll-atlanta-2026-12-14-1900-moe-s-and-joe-s",
+          "date": "2026-12-14",
+          "time": "19:00",
+          "label": "Moe's and Joe's",
+          "timezone": "America/New_York",
+          "sourceId": "freeroll-atlanta-schedule"
+        },
+        {
+          "id": "freeroll-atlanta-2026-12-15-1800-sweet-auburn-bbq",
+          "date": "2026-12-15",
+          "time": "18:00",
+          "label": "Sweet Auburn BBQ",
+          "timezone": "America/New_York",
+          "sourceId": "freeroll-atlanta-schedule"
+        },
+        {
+          "id": "freeroll-atlanta-2026-12-15-2000-little-5-pub",
+          "date": "2026-12-15",
+          "time": "20:00",
+          "label": "Little 5 Pub",
+          "timezone": "America/New_York",
+          "sourceId": "freeroll-atlanta-schedule"
+        },
+        {
+          "id": "freeroll-atlanta-2026-12-16-1800-neighbor-s-pub",
+          "date": "2026-12-16",
+          "time": "18:00",
+          "label": "Neighbor's Pub",
+          "timezone": "America/New_York",
+          "sourceId": "freeroll-atlanta-schedule"
+        },
+        {
+          "id": "freeroll-atlanta-2026-12-16-2000-limerick-junction-pub",
+          "date": "2026-12-16",
+          "time": "20:00",
+          "label": "Limerick Junction Pub",
+          "timezone": "America/New_York",
+          "sourceId": "freeroll-atlanta-schedule"
+        },
+        {
+          "id": "freeroll-atlanta-2026-12-18-1900-neighbor-s-pub",
+          "date": "2026-12-18",
+          "time": "19:00",
+          "label": "Neighbor's Pub",
+          "timezone": "America/New_York",
+          "sourceId": "freeroll-atlanta-schedule"
+        },
+        {
+          "id": "freeroll-atlanta-2026-12-19-1300-the-independent",
+          "date": "2026-12-19",
+          "time": "13:00",
+          "label": "The Independent",
+          "timezone": "America/New_York",
+          "sourceId": "freeroll-atlanta-schedule"
+        },
+        {
+          "id": "freeroll-atlanta-2026-12-19-1500-the-independent",
+          "date": "2026-12-19",
+          "time": "15:00",
+          "label": "The Independent",
+          "timezone": "America/New_York",
+          "sourceId": "freeroll-atlanta-schedule"
+        },
+        {
+          "id": "freeroll-atlanta-2026-12-20-1300-the-independent",
+          "date": "2026-12-20",
+          "time": "13:00",
+          "label": "The Independent",
+          "timezone": "America/New_York",
+          "sourceId": "freeroll-atlanta-schedule"
+        },
+        {
+          "id": "freeroll-atlanta-2026-12-20-1600-milltown-arms-tavern",
+          "date": "2026-12-20",
+          "time": "16:00",
+          "label": "Milltown Arms Tavern",
+          "timezone": "America/New_York",
+          "sourceId": "freeroll-atlanta-schedule"
+        },
+        {
+          "id": "freeroll-atlanta-2026-12-20-1900-little-5-pub",
+          "date": "2026-12-20",
+          "time": "19:00",
+          "label": "Little 5 Pub",
+          "timezone": "America/New_York",
+          "sourceId": "freeroll-atlanta-schedule"
+        },
+        {
+          "id": "freeroll-atlanta-2026-12-21-1900-moe-s-and-joe-s",
+          "date": "2026-12-21",
+          "time": "19:00",
+          "label": "Moe's and Joe's",
+          "timezone": "America/New_York",
+          "sourceId": "freeroll-atlanta-schedule"
+        },
+        {
+          "id": "freeroll-atlanta-2026-12-22-1800-sweet-auburn-bbq",
+          "date": "2026-12-22",
+          "time": "18:00",
+          "label": "Sweet Auburn BBQ",
+          "timezone": "America/New_York",
+          "sourceId": "freeroll-atlanta-schedule"
+        },
+        {
+          "id": "freeroll-atlanta-2026-12-22-2000-little-5-pub",
+          "date": "2026-12-22",
+          "time": "20:00",
+          "label": "Little 5 Pub",
+          "timezone": "America/New_York",
+          "sourceId": "freeroll-atlanta-schedule"
+        },
+        {
+          "id": "freeroll-atlanta-2026-12-23-1800-neighbor-s-pub",
+          "date": "2026-12-23",
+          "time": "18:00",
+          "label": "Neighbor's Pub",
+          "timezone": "America/New_York",
+          "sourceId": "freeroll-atlanta-schedule"
+        },
+        {
+          "id": "freeroll-atlanta-2026-12-23-2000-limerick-junction-pub",
+          "date": "2026-12-23",
+          "time": "20:00",
+          "label": "Limerick Junction Pub",
+          "timezone": "America/New_York",
+          "sourceId": "freeroll-atlanta-schedule"
+        },
+        {
+          "id": "freeroll-atlanta-2026-12-26-1300-the-independent",
+          "date": "2026-12-26",
+          "time": "13:00",
+          "label": "The Independent",
+          "timezone": "America/New_York",
+          "sourceId": "freeroll-atlanta-schedule"
+        },
+        {
+          "id": "freeroll-atlanta-2026-12-26-1500-the-independent",
+          "date": "2026-12-26",
+          "time": "15:00",
+          "label": "The Independent",
+          "timezone": "America/New_York",
+          "sourceId": "freeroll-atlanta-schedule"
+        },
+        {
+          "id": "freeroll-atlanta-2026-12-27-1300-the-independent",
+          "date": "2026-12-27",
+          "time": "13:00",
+          "label": "The Independent",
+          "timezone": "America/New_York",
+          "sourceId": "freeroll-atlanta-schedule"
+        },
+        {
+          "id": "freeroll-atlanta-2026-12-27-1600-milltown-arms-tavern",
+          "date": "2026-12-27",
+          "time": "16:00",
+          "label": "Milltown Arms Tavern",
+          "timezone": "America/New_York",
+          "sourceId": "freeroll-atlanta-schedule"
+        },
+        {
+          "id": "freeroll-atlanta-2026-12-27-1900-little-5-pub",
+          "date": "2026-12-27",
+          "time": "19:00",
+          "label": "Little 5 Pub",
+          "timezone": "America/New_York",
+          "sourceId": "freeroll-atlanta-schedule"
+        },
+        {
+          "id": "freeroll-atlanta-2026-12-28-1900-moe-s-and-joe-s",
+          "date": "2026-12-28",
+          "time": "19:00",
+          "label": "Moe's and Joe's",
+          "timezone": "America/New_York",
+          "sourceId": "freeroll-atlanta-schedule"
+        },
+        {
+          "id": "freeroll-atlanta-2026-12-29-1800-sweet-auburn-bbq",
+          "date": "2026-12-29",
+          "time": "18:00",
+          "label": "Sweet Auburn BBQ",
+          "timezone": "America/New_York",
+          "sourceId": "freeroll-atlanta-schedule"
+        },
+        {
+          "id": "freeroll-atlanta-2026-12-29-2000-little-5-pub",
+          "date": "2026-12-29",
+          "time": "20:00",
+          "label": "Little 5 Pub",
+          "timezone": "America/New_York",
+          "sourceId": "freeroll-atlanta-schedule"
+        },
+        {
+          "id": "freeroll-atlanta-2026-12-30-1800-neighbor-s-pub",
+          "date": "2026-12-30",
+          "time": "18:00",
+          "label": "Neighbor's Pub",
+          "timezone": "America/New_York",
+          "sourceId": "freeroll-atlanta-schedule"
+        },
+        {
+          "id": "freeroll-atlanta-2026-12-30-2000-limerick-junction-pub",
+          "date": "2026-12-30",
+          "time": "20:00",
+          "label": "Limerick Junction Pub",
+          "timezone": "America/New_York",
+          "sourceId": "freeroll-atlanta-schedule"
         }
       ],
       "timezone": "America/New_York"
@@ -1076,9 +1308,9 @@
       "freeroll-atlanta-welcome",
       "freeroll-atlanta-prizes"
     ],
-    "checkedAt": "2026-10-15T07:11:49.515106Z",
-    "updatedAt": "2026-10-15T07:12:59.573271Z",
-    "reviewNote": "The schedule says late entry lasts 1 hour 40 minutes, while the rules say 1 hour. A registration deadline is not confirmed. The 2 October 19:00 calendar entries overlap and one is marked qualifiers only; eligibility for that start is not confirmed. The November 6 19:00 entries also overlap, with one marked monthly qualifiers only; no November 6 start is listed pending clarification."
+    "checkedAt": "2026-12-13T15:22:16Z",
+    "updatedAt": "2026-12-13T15:34:09Z",
+    "reviewNote": "The schedule allows 1 hour 40 minutes for late entry. The rules say one hour. Arrive before the listed start or check with the venue."
   },
   {
     "id": "riverchasers-live-poker",
@@ -1116,7 +1348,7 @@
       "details": "The organizer advertises local prizes and routes to league championships. Check the venue’s current prize terms; a championship prize is not a guaranteed reward at an ordinary league game."
     },
     "schedule": {
-      "text": "Selected official league starts are verified for October 1–6, 2026 in Pennsylvania and New Jersey. Times are local to each venue. The separate qualified championship is not an open-entry free league game; use the official calendar for last-minute changes.",
+      "text": "Selected Pennsylvania and New Jersey league games from December 13 to 17, 2026. Use the official calendar to check the venue and any last-minute changes.",
       "timezone": "America/New_York",
       "endDate": null,
       "slots": [
@@ -1503,13 +1735,292 @@
           "time": "19:00",
           "timezone": "America/New_York",
           "sourceId": "riverchasers-bpo"
+        },
+        {
+          "id": "riverchasers-live-poker-2026-12-13-1700-chalfont-tavern-chalfont-pa",
+          "date": "2026-12-13",
+          "time": "17:00",
+          "label": "Chalfont Tavern — Chalfont, PA",
+          "timezone": "America/New_York",
+          "sourceId": "riverchasers-bpo",
+          "usState": "PA"
+        },
+        {
+          "id": "riverchasers-live-poker-2026-12-13-1700-italian-american-club-tuckerton-nj",
+          "date": "2026-12-13",
+          "time": "17:00",
+          "label": "Italian American Club — Tuckerton, NJ",
+          "timezone": "America/New_York",
+          "sourceId": "riverchasers-bpo",
+          "usState": "NJ"
+        },
+        {
+          "id": "riverchasers-live-poker-2026-12-13-1930-italian-american-club-tuckerton-nj",
+          "date": "2026-12-13",
+          "time": "19:30",
+          "label": "Italian American Club — Tuckerton, NJ",
+          "timezone": "America/New_York",
+          "sourceId": "riverchasers-bpo",
+          "usState": "NJ"
+        },
+        {
+          "id": "riverchasers-live-poker-2026-12-14-1900-big-head-s-pub-richboro-pa",
+          "date": "2026-12-14",
+          "time": "19:00",
+          "label": "Big Head's Pub — Richboro, PA",
+          "timezone": "America/New_York",
+          "sourceId": "riverchasers-bpo",
+          "usState": "PA"
+        },
+        {
+          "id": "riverchasers-live-poker-2026-12-14-1900-fitzwater-station-phoenixville-pa",
+          "date": "2026-12-14",
+          "time": "19:00",
+          "label": "Fitzwater Station — Phoenixville, PA",
+          "timezone": "America/New_York",
+          "sourceId": "riverchasers-bpo",
+          "usState": "PA"
+        },
+        {
+          "id": "riverchasers-live-poker-2026-12-14-1900-hill-to-hill-grille-bethlehem-pa",
+          "date": "2026-12-14",
+          "time": "19:00",
+          "label": "Hill to Hill Grille — Bethlehem, PA",
+          "timezone": "America/New_York",
+          "sourceId": "riverchasers-bpo",
+          "usState": "PA"
+        },
+        {
+          "id": "riverchasers-live-poker-2026-12-14-1900-root-cellar-tavern-dorothy-nj",
+          "date": "2026-12-14",
+          "time": "19:00",
+          "label": "Root Cellar Tavern — Dorothy, NJ",
+          "timezone": "America/New_York",
+          "sourceId": "riverchasers-bpo",
+          "usState": "NJ"
+        },
+        {
+          "id": "riverchasers-live-poker-2026-12-14-1900-villa-nova-sports-b-g-lancaster-pa",
+          "date": "2026-12-14",
+          "time": "19:00",
+          "label": "Villa Nova Sports B&G — Lancaster, PA",
+          "timezone": "America/New_York",
+          "sourceId": "riverchasers-bpo",
+          "usState": "PA"
+        },
+        {
+          "id": "riverchasers-live-poker-2026-12-14-1930-pizza-time-saloon-west-point-pa",
+          "date": "2026-12-14",
+          "time": "19:30",
+          "label": "Pizza Time Saloon — West Point, PA",
+          "timezone": "America/New_York",
+          "sourceId": "riverchasers-bpo",
+          "usState": "PA"
+        },
+        {
+          "id": "riverchasers-live-poker-2026-12-15-1830-bertie-s-inn-reading-pa",
+          "date": "2026-12-15",
+          "time": "18:30",
+          "label": "Bertie's Inn — Reading, PA",
+          "timezone": "America/New_York",
+          "sourceId": "riverchasers-bpo",
+          "usState": "PA"
+        },
+        {
+          "id": "riverchasers-live-poker-2026-12-15-1830-ranch-city-brewing-easton-pa",
+          "date": "2026-12-15",
+          "time": "18:30",
+          "label": "Ranch City Brewing — Easton, PA",
+          "timezone": "America/New_York",
+          "sourceId": "riverchasers-bpo",
+          "usState": "PA"
+        },
+        {
+          "id": "riverchasers-live-poker-2026-12-15-1900-5-west-palmyra-nj",
+          "date": "2026-12-15",
+          "time": "19:00",
+          "label": "5 West — Palmyra, NJ",
+          "timezone": "America/New_York",
+          "sourceId": "riverchasers-bpo",
+          "usState": "NJ"
+        },
+        {
+          "id": "riverchasers-live-poker-2026-12-15-1900-creekside-sports-bar-limerick-pa",
+          "date": "2026-12-15",
+          "time": "19:00",
+          "label": "Creekside Sports Bar — Limerick, PA",
+          "timezone": "America/New_York",
+          "sourceId": "riverchasers-bpo",
+          "usState": "PA"
+        },
+        {
+          "id": "riverchasers-live-poker-2026-12-15-1900-station-house-tavern-bar-lancaster-pa",
+          "date": "2026-12-15",
+          "time": "19:00",
+          "label": "Station House Tavern & Bar — Lancaster, PA",
+          "timezone": "America/New_York",
+          "sourceId": "riverchasers-bpo",
+          "usState": "PA"
+        },
+        {
+          "id": "riverchasers-live-poker-2026-12-15-1930-chambers-19-doylestown-pa",
+          "date": "2026-12-15",
+          "time": "19:30",
+          "label": "Chambers 19 — Doylestown, PA",
+          "timezone": "America/New_York",
+          "sourceId": "riverchasers-bpo",
+          "usState": "PA"
+        },
+        {
+          "id": "riverchasers-live-poker-2026-12-15-2000-jerzee-s-sports-bar-glenside-pa",
+          "date": "2026-12-15",
+          "time": "20:00",
+          "label": "Jerzee's Sports Bar — Glenside, PA",
+          "timezone": "America/New_York",
+          "sourceId": "riverchasers-bpo",
+          "usState": "PA"
+        },
+        {
+          "id": "riverchasers-live-poker-2026-12-16-1830-pikeville-sportsman-s-assoc-oley-pa",
+          "date": "2026-12-16",
+          "time": "18:30",
+          "label": "Pikeville Sportsman’s Assoc. — Oley, PA",
+          "timezone": "America/New_York",
+          "sourceId": "riverchasers-bpo",
+          "usState": "PA"
+        },
+        {
+          "id": "riverchasers-live-poker-2026-12-16-1900-lucky-dog-cafe-lancaster-pa",
+          "date": "2026-12-16",
+          "time": "19:00",
+          "label": "Lucky Dog Cafe — Lancaster, PA",
+          "timezone": "America/New_York",
+          "sourceId": "riverchasers-bpo",
+          "usState": "PA"
+        },
+        {
+          "id": "riverchasers-live-poker-2026-12-16-1900-hill-to-hill-grille-bethlehem-pa",
+          "date": "2026-12-16",
+          "time": "19:00",
+          "label": "Hill to Hill Grille — Bethlehem, PA",
+          "timezone": "America/New_York",
+          "sourceId": "riverchasers-bpo",
+          "usState": "PA"
+        },
+        {
+          "id": "riverchasers-live-poker-2026-12-16-1900-italian-american-club-tuckerton-nj",
+          "date": "2026-12-16",
+          "time": "19:00",
+          "label": "Italian American Club — Tuckerton, NJ",
+          "timezone": "America/New_York",
+          "sourceId": "riverchasers-bpo",
+          "usState": "NJ"
+        },
+        {
+          "id": "riverchasers-live-poker-2026-12-16-1900-uno-pizzeria-grill-bensalem-bensalem-pa",
+          "date": "2026-12-16",
+          "time": "19:00",
+          "label": "UNO Pizzeria & Grill - Bensalem — Bensalem, PA",
+          "timezone": "America/New_York",
+          "sourceId": "riverchasers-bpo",
+          "usState": "PA"
+        },
+        {
+          "id": "riverchasers-live-poker-2026-12-16-1900-uno-pizzeria-grill-newtown-square-newtown-square-pa",
+          "date": "2026-12-16",
+          "time": "19:00",
+          "label": "UNO Pizzeria & Grill - Newtown Square — Newtown Square, PA",
+          "timezone": "America/New_York",
+          "sourceId": "riverchasers-bpo",
+          "usState": "PA"
+        },
+        {
+          "id": "riverchasers-live-poker-2026-12-16-1930-fran-s-pub-new-hope-pa",
+          "date": "2026-12-16",
+          "time": "19:30",
+          "label": "Fran's Pub — New Hope, PA",
+          "timezone": "America/New_York",
+          "sourceId": "riverchasers-bpo",
+          "usState": "PA"
+        },
+        {
+          "id": "riverchasers-live-poker-2026-12-16-1930-oreland-inn-oreland-pa",
+          "date": "2026-12-16",
+          "time": "19:30",
+          "label": "Oreland Inn — Oreland, PA",
+          "timezone": "America/New_York",
+          "sourceId": "riverchasers-bpo",
+          "usState": "PA"
+        },
+        {
+          "id": "riverchasers-live-poker-2026-12-17-1830-decades-restaurant-and-bar-hamilton-nj",
+          "date": "2026-12-17",
+          "time": "18:30",
+          "label": "Decades Restaurant and Bar — Hamilton, NJ",
+          "timezone": "America/New_York",
+          "sourceId": "riverchasers-bpo",
+          "usState": "NJ"
+        },
+        {
+          "id": "riverchasers-live-poker-2026-12-17-1830-liberty-fire-co-1-social-quarters-sinking-spring-pa",
+          "date": "2026-12-17",
+          "time": "18:30",
+          "label": "Liberty Fire Co 1 Social Quarters — Sinking Spring, PA",
+          "timezone": "America/New_York",
+          "sourceId": "riverchasers-bpo",
+          "usState": "PA"
+        },
+        {
+          "id": "riverchasers-live-poker-2026-12-17-1900-villa-nova-sports-b-g-lancaster-pa",
+          "date": "2026-12-17",
+          "time": "19:00",
+          "label": "Villa Nova Sports B&G — Lancaster, PA",
+          "timezone": "America/New_York",
+          "sourceId": "riverchasers-bpo",
+          "usState": "PA"
+        },
+        {
+          "id": "riverchasers-live-poker-2026-12-17-1900-creekside-sports-bar-limerick-pa",
+          "date": "2026-12-17",
+          "time": "19:00",
+          "label": "Creekside Sports Bar — Limerick, PA",
+          "timezone": "America/New_York",
+          "sourceId": "riverchasers-bpo",
+          "usState": "PA"
+        },
+        {
+          "id": "riverchasers-live-poker-2026-12-17-1900-leaf-cigar-bar-easton-pa",
+          "date": "2026-12-17",
+          "time": "19:00",
+          "label": "Leaf Cigar Bar — Easton, PA",
+          "timezone": "America/New_York",
+          "sourceId": "riverchasers-bpo",
+          "usState": "PA"
+        },
+        {
+          "id": "riverchasers-live-poker-2026-12-17-1900-root-cellar-tavern-dorothy-nj",
+          "date": "2026-12-17",
+          "time": "19:00",
+          "label": "Root Cellar Tavern — Dorothy, NJ",
+          "timezone": "America/New_York",
+          "sourceId": "riverchasers-bpo",
+          "usState": "NJ"
+        },
+        {
+          "id": "riverchasers-live-poker-2026-12-17-1900-the-bucks-club-jamison-pa",
+          "date": "2026-12-17",
+          "time": "19:00",
+          "label": "The Bucks Club — Jamison, PA",
+          "timezone": "America/New_York",
+          "sourceId": "riverchasers-bpo",
+          "usState": "PA"
         }
       ]
     },
     "sections": [
       {
         "title": "Can anyone enter the championship?",
-        "text": "No. The published Season 40 rules require qualification and an entry fee. Do not confuse those finals with the free public league games."
+        "text": "The Season 40 championship required qualification and an entry fee. Its December 6 final has ended. Check the rules for the next season separately."
       },
       {
         "title": "Where should I check before travelling?",
@@ -1530,19 +2041,19 @@
         "sourceId": "riverchasers-bpo"
       },
       {
-        "label": "Official championship qualification and fee rules",
-        "url": "https://www.riverchasers.com/news/season39championship-ytwhx",
+        "label": "Season 40 championship rules (past final)",
+        "url": "https://www.riverchasers.com/news/season40championship",
         "kind": "rules",
-        "sourceId": "riverchasers-season40"
+        "sourceId": "riverchasers-season40-championship"
       }
     ],
     "sourceIds": [
       "riverchasers-home",
       "riverchasers-bpo",
-      "riverchasers-season40"
+      "riverchasers-season40-championship"
     ],
-    "checkedAt": "2026-10-03T05:10:54Z",
-    "updatedAt": "2026-10-01T05:19:00Z",
+    "checkedAt": "2026-12-13T15:22:18Z",
+    "updatedAt": "2026-12-13T15:34:09Z",
     "reviewNote": null
   },
   {
@@ -1574,7 +2085,7 @@
         "TX",
         "WI"
       ],
-      "note": "The official directory lists leagues in Colorado, Delaware, Florida, Illinois, Indiana, Minnesota, Nebraska, Nevada, New Jersey, New York, North Dakota, South Dakota, Texas and Wisconsin. Availability is venue-specific, not statewide. This guide covers live league play only."
+      "note": "The official directory lists regions in Colorado, Delaware, Florida, Illinois, Indiana, Minnesota, Nebraska, Nevada, New Jersey, New York, North Dakota, South Dakota, Texas and Wisconsin. Colorado showed zero listed venues at this check. Confirm an individual host before making plans."
     },
     "entry": {
       "buyIn": 0,
@@ -1637,8 +2148,8 @@
       "fpn-regions",
       "fpn-about"
     ],
-    "checkedAt": "2026-10-07T04:21:24Z",
-    "updatedAt": "2026-09-21T05:14:39Z",
+    "checkedAt": "2026-12-13T15:22:19Z",
+    "updatedAt": "2026-12-13T15:34:09Z",
     "reviewNote": null
   },
   {
@@ -1731,7 +2242,7 @@
       "wtp-live-complete-rules",
       "wtp-live-regions"
     ],
-    "checkedAt": "2026-10-03T05:10:54Z",
+    "checkedAt": "2026-12-13T15:22:21Z",
     "updatedAt": "2026-09-23T05:27:46Z",
     "reviewNote": null
   },
@@ -1770,7 +2281,7 @@
       "details": "The schedule lists gift-certificate competitions and a Winners betting-voucher final. These are not guaranteed cash payments to every participant."
     },
     "schedule": {
-      "text": "Ordinary games follow the official weekly timetable, subject to venue notices. Buttero has announced no Friday game on October 30; its replacement Thursday notice has conflicting dates. Earlier October finals below are historical, and new final dates are currently TBA.",
+      "text": "The Pasadena tournament at Winners in Bayonne on December 20 is for qualifiers. The organizer lists no Buttero game on December 18 or 25. Confirm other weekly games on the venue calendar.",
       "timezone": "America/New_York",
       "endDate": null,
       "slots": [
@@ -1829,6 +2340,14 @@
           "label": "Winners, Bayonne — qualified Pasadena final",
           "timezone": "America/New_York",
           "sourceId": "wfp-nj-schedule"
+        },
+        {
+          "id": "world-free-poker-new-jersey-2026-12-20-1300-winners-bayonne-qualified-pasadena-tournament",
+          "date": "2026-12-20",
+          "time": "13:00",
+          "label": "Winners, Bayonne — qualified Pasadena tournament",
+          "timezone": "America/New_York",
+          "sourceId": "wfp-nj-schedule"
         }
       ]
     },
@@ -1871,9 +2390,9 @@
       "wfp-nj-faq",
       "wfp-nj-scoring"
     ],
-    "checkedAt": "2026-10-26T06:48:24.586785Z",
-    "updatedAt": "2026-10-26T06:48:24.586785Z",
-    "reviewNote": "Buttero’s notice says October 29 at 7 pm, but the October 30 cancellation line says Thursday the 28th. Confirm the replacement date with the organizer; no new dated start is added while this conflicts. The current page now marks upcoming monthly finals TBA; earlier confirmed October starts are retained as history."
+    "checkedAt": "2026-12-13T15:22:21Z",
+    "updatedAt": "2026-12-13T15:34:09Z",
+    "reviewNote": "The December 20 Sit-N-Go is listed at both 3 pm and approximately 2 pm. Its start is withheld. Check with the organizer."
   },
   {
     "id": "ggpoker-uk-freerolls",
@@ -1916,7 +2435,7 @@
     "sections": [
       {
         "title": "How does the no-deposit route work?",
-        "text": "Official help describes three Daily tickets after a genuinely new account completes basic verification. Those tickets expire after seven days; Daily-won Weekly tickets expire after 30 days."
+        "text": "New GGPoker Network players can receive three Daily tickets after basic verification. Use them within seven days. Each Daily qualifier awards tickets to the Weekly final for paid places. Check ticket expiry in the client."
       },
       {
         "title": "What should existing players check?",
@@ -1948,8 +2467,8 @@
       "gg-uk-weekly-freeroll",
       "gg-uk-house-rules"
     ],
-    "checkedAt": "2026-10-02T05:22:15Z",
-    "updatedAt": "2026-09-26T05:15:30Z",
+    "checkedAt": "2026-12-13T15:22:24Z",
+    "updatedAt": "2026-12-13T15:34:09Z",
     "reviewNote": null
   },
   {
@@ -2018,7 +2537,7 @@
       "redtooth-tavern-online",
       "redtooth-tavern-terms"
     ],
-    "checkedAt": "2026-10-03T05:10:54Z",
+    "checkedAt": "2026-12-13T15:22:24Z",
     "updatedAt": "2026-09-30T05:20:09Z",
     "reviewNote": null
   },
@@ -2090,7 +2609,7 @@
       "maverick-mi-faq",
       "maverick-mi-locations"
     ],
-    "checkedAt": "2026-10-22T04:58:42.769406Z",
+    "checkedAt": "2026-12-13T15:22:25Z",
     "updatedAt": "2026-10-01T05:19:00Z",
     "reviewNote": null
   },
@@ -2165,9 +2684,9 @@
       "nqv-florida-rules",
       "nqv-florida-home"
     ],
-    "checkedAt": "2026-10-31T05:09:12.537230Z",
-    "updatedAt": "2026-10-31T05:09:12.537230Z",
-    "reviewNote": "The current organizer notice gives noon for the November 7 Quads tournament, replacing the previously listed 13:00."
+    "checkedAt": "2026-12-13T15:34:09Z",
+    "updatedAt": "2026-12-13T15:34:09Z",
+    "reviewNote": null
   },
   {
     "id": "straight-flush-minnesota",
@@ -2203,7 +2722,7 @@
       "details": "Championship rewards vary. Noncash grand prizes require age 21; the rules describe a reduced cash alternative for younger eligible winners. No guaranteed cash prize per weekly game is listed here."
     },
     "schedule": {
-      "text": "Selected official starts are listed through November 1, 2026. The organizer has cancelled the November 1 Doghouse game; it is excluded below. Confirm notices before travelling.",
+      "text": "Selected Minnesota venue starts through December 31, 2026. Check the venue for holiday changes and age restrictions.",
       "timezone": "America/Chicago",
       "endDate": null,
       "slots": [
@@ -2542,6 +3061,246 @@
           "time": "16:00",
           "timezone": "America/Chicago",
           "sourceId": "straight-flush-mn-calendar"
+        },
+        {
+          "id": "straight-flush-minnesota-2026-12-13-1600-mc-s-pub",
+          "date": "2026-12-13",
+          "time": "16:00",
+          "label": "MC's Pub",
+          "timezone": "America/Chicago",
+          "sourceId": "straight-flush-mn-calendar"
+        },
+        {
+          "id": "straight-flush-minnesota-2026-12-14-1900-chanhassen-legion-post-580",
+          "date": "2026-12-14",
+          "time": "19:00",
+          "label": "Chanhassen Legion Post 580",
+          "timezone": "America/Chicago",
+          "sourceId": "straight-flush-mn-calendar"
+        },
+        {
+          "id": "straight-flush-minnesota-2026-12-14-1900-scratch-pizzeria",
+          "date": "2026-12-14",
+          "time": "19:00",
+          "label": "Scratch Pizzeria",
+          "timezone": "America/Chicago",
+          "sourceId": "straight-flush-mn-calendar"
+        },
+        {
+          "id": "straight-flush-minnesota-2026-12-15-1900-jersey-s-bar-and-gril",
+          "date": "2026-12-15",
+          "time": "19:00",
+          "label": "Jersey's Bar And Gril",
+          "timezone": "America/Chicago",
+          "sourceId": "straight-flush-mn-calendar"
+        },
+        {
+          "id": "straight-flush-minnesota-2026-12-15-1900-muddy-chicken",
+          "date": "2026-12-15",
+          "time": "19:00",
+          "label": "Muddy Chicken",
+          "timezone": "America/Chicago",
+          "sourceId": "straight-flush-mn-calendar"
+        },
+        {
+          "id": "straight-flush-minnesota-2026-12-16-1900-mad-jacks-sports-cafe",
+          "date": "2026-12-16",
+          "time": "19:00",
+          "label": "Mad Jacks Sports Cafe",
+          "timezone": "America/Chicago",
+          "sourceId": "straight-flush-mn-calendar"
+        },
+        {
+          "id": "straight-flush-minnesota-2026-12-16-1900-scratch-pizzeria",
+          "date": "2026-12-16",
+          "time": "19:00",
+          "label": "Scratch Pizzeria",
+          "timezone": "America/Chicago",
+          "sourceId": "straight-flush-mn-calendar"
+        },
+        {
+          "id": "straight-flush-minnesota-2026-12-17-1900-arde-s-bar-grill",
+          "date": "2026-12-17",
+          "time": "19:00",
+          "label": "Arde's Bar & Grill",
+          "timezone": "America/Chicago",
+          "sourceId": "straight-flush-mn-calendar"
+        },
+        {
+          "id": "straight-flush-minnesota-2026-12-18-2030-scratch-pizzeria",
+          "date": "2026-12-18",
+          "time": "20:30",
+          "label": "Scratch Pizzeria",
+          "timezone": "America/Chicago",
+          "sourceId": "straight-flush-mn-calendar"
+        },
+        {
+          "id": "straight-flush-minnesota-2026-12-19-1530-mc-s-pub",
+          "date": "2026-12-19",
+          "time": "15:30",
+          "label": "MC's Pub",
+          "timezone": "America/Chicago",
+          "sourceId": "straight-flush-mn-calendar"
+        },
+        {
+          "id": "straight-flush-minnesota-2026-12-20-1600-mc-s-pub",
+          "date": "2026-12-20",
+          "time": "16:00",
+          "label": "MC's Pub",
+          "timezone": "America/Chicago",
+          "sourceId": "straight-flush-mn-calendar"
+        },
+        {
+          "id": "straight-flush-minnesota-2026-12-20-1900-the-dog-house-bar-grill",
+          "date": "2026-12-20",
+          "time": "19:00",
+          "label": "The Dog House Bar & Grill",
+          "timezone": "America/Chicago",
+          "sourceId": "straight-flush-mn-calendar"
+        },
+        {
+          "id": "straight-flush-minnesota-2026-12-21-1900-chanhassen-legion-post-580",
+          "date": "2026-12-21",
+          "time": "19:00",
+          "label": "Chanhassen Legion Post 580",
+          "timezone": "America/Chicago",
+          "sourceId": "straight-flush-mn-calendar"
+        },
+        {
+          "id": "straight-flush-minnesota-2026-12-21-1900-scratch-pizzeria",
+          "date": "2026-12-21",
+          "time": "19:00",
+          "label": "Scratch Pizzeria",
+          "timezone": "America/Chicago",
+          "sourceId": "straight-flush-mn-calendar"
+        },
+        {
+          "id": "straight-flush-minnesota-2026-12-22-1900-jersey-s-bar-and-gril",
+          "date": "2026-12-22",
+          "time": "19:00",
+          "label": "Jersey's Bar And Gril",
+          "timezone": "America/Chicago",
+          "sourceId": "straight-flush-mn-calendar"
+        },
+        {
+          "id": "straight-flush-minnesota-2026-12-22-1900-muddy-chicken",
+          "date": "2026-12-22",
+          "time": "19:00",
+          "label": "Muddy Chicken",
+          "timezone": "America/Chicago",
+          "sourceId": "straight-flush-mn-calendar"
+        },
+        {
+          "id": "straight-flush-minnesota-2026-12-23-1900-mad-jacks-sports-cafe",
+          "date": "2026-12-23",
+          "time": "19:00",
+          "label": "Mad Jacks Sports Cafe",
+          "timezone": "America/Chicago",
+          "sourceId": "straight-flush-mn-calendar"
+        },
+        {
+          "id": "straight-flush-minnesota-2026-12-23-1900-scratch-pizzeria",
+          "date": "2026-12-23",
+          "time": "19:00",
+          "label": "Scratch Pizzeria",
+          "timezone": "America/Chicago",
+          "sourceId": "straight-flush-mn-calendar"
+        },
+        {
+          "id": "straight-flush-minnesota-2026-12-24-1900-arde-s-bar-grill",
+          "date": "2026-12-24",
+          "time": "19:00",
+          "label": "Arde's Bar & Grill",
+          "timezone": "America/Chicago",
+          "sourceId": "straight-flush-mn-calendar"
+        },
+        {
+          "id": "straight-flush-minnesota-2026-12-25-2030-scratch-pizzeria",
+          "date": "2026-12-25",
+          "time": "20:30",
+          "label": "Scratch Pizzeria",
+          "timezone": "America/Chicago",
+          "sourceId": "straight-flush-mn-calendar"
+        },
+        {
+          "id": "straight-flush-minnesota-2026-12-26-1530-mc-s-pub",
+          "date": "2026-12-26",
+          "time": "15:30",
+          "label": "MC's Pub",
+          "timezone": "America/Chicago",
+          "sourceId": "straight-flush-mn-calendar"
+        },
+        {
+          "id": "straight-flush-minnesota-2026-12-27-1600-mc-s-pub",
+          "date": "2026-12-27",
+          "time": "16:00",
+          "label": "MC's Pub",
+          "timezone": "America/Chicago",
+          "sourceId": "straight-flush-mn-calendar"
+        },
+        {
+          "id": "straight-flush-minnesota-2026-12-27-1900-the-dog-house-bar-grill",
+          "date": "2026-12-27",
+          "time": "19:00",
+          "label": "The Dog House Bar & Grill",
+          "timezone": "America/Chicago",
+          "sourceId": "straight-flush-mn-calendar"
+        },
+        {
+          "id": "straight-flush-minnesota-2026-12-28-1900-chanhassen-legion-post-580",
+          "date": "2026-12-28",
+          "time": "19:00",
+          "label": "Chanhassen Legion Post 580",
+          "timezone": "America/Chicago",
+          "sourceId": "straight-flush-mn-calendar"
+        },
+        {
+          "id": "straight-flush-minnesota-2026-12-28-1900-scratch-pizzeria",
+          "date": "2026-12-28",
+          "time": "19:00",
+          "label": "Scratch Pizzeria",
+          "timezone": "America/Chicago",
+          "sourceId": "straight-flush-mn-calendar"
+        },
+        {
+          "id": "straight-flush-minnesota-2026-12-29-1900-jersey-s-bar-and-gril",
+          "date": "2026-12-29",
+          "time": "19:00",
+          "label": "Jersey's Bar And Gril",
+          "timezone": "America/Chicago",
+          "sourceId": "straight-flush-mn-calendar"
+        },
+        {
+          "id": "straight-flush-minnesota-2026-12-29-1900-muddy-chicken",
+          "date": "2026-12-29",
+          "time": "19:00",
+          "label": "Muddy Chicken",
+          "timezone": "America/Chicago",
+          "sourceId": "straight-flush-mn-calendar"
+        },
+        {
+          "id": "straight-flush-minnesota-2026-12-30-1900-mad-jacks-sports-cafe",
+          "date": "2026-12-30",
+          "time": "19:00",
+          "label": "Mad Jacks Sports Cafe",
+          "timezone": "America/Chicago",
+          "sourceId": "straight-flush-mn-calendar"
+        },
+        {
+          "id": "straight-flush-minnesota-2026-12-30-1900-scratch-pizzeria",
+          "date": "2026-12-30",
+          "time": "19:00",
+          "label": "Scratch Pizzeria",
+          "timezone": "America/Chicago",
+          "sourceId": "straight-flush-mn-calendar"
+        },
+        {
+          "id": "straight-flush-minnesota-2026-12-31-1900-arde-s-bar-grill",
+          "date": "2026-12-31",
+          "time": "19:00",
+          "label": "Arde's Bar & Grill",
+          "timezone": "America/Chicago",
+          "sourceId": "straight-flush-mn-calendar"
         }
       ]
     },
@@ -2585,9 +3344,9 @@
       "straight-flush-mn-rules",
       "straight-flush-mn-calendar"
     ],
-    "checkedAt": "2026-10-31T05:09:12.537230Z",
-    "updatedAt": "2026-10-31T05:09:12.537230Z",
-    "reviewNote": "The November 1 Doghouse cancellation notice overrides the calendar entry. The earlier October 4 cancellation remains excluded."
+    "checkedAt": "2026-12-13T15:22:27Z",
+    "updatedAt": "2026-12-13T15:34:09Z",
+    "reviewNote": "The organizer posted a December 13 cancellation for Doghouse despite its calendar entry. That start is excluded."
   },
   {
     "id": "all-in-atlanta-georgia",
@@ -2645,7 +3404,7 @@
     "sourceIds": [
       "all-in-atlanta-official"
     ],
-    "checkedAt": "2026-10-07T04:21:41Z",
+    "checkedAt": "2026-12-13T15:22:26Z",
     "updatedAt": "2026-10-07T04:21:41Z",
     "reviewNote": null
   },
@@ -2728,7 +3487,7 @@
       "florida-free-rules",
       "florida-free-tournaments"
     ],
-    "checkedAt": "2026-10-30T05:10:22.107147Z",
+    "checkedAt": "2026-12-13T15:22:29Z",
     "updatedAt": "2026-10-30T05:10:22.107147Z",
     "reviewNote": "Official pages disagree on some special-event meal times, the quarterly event number and the championship start time. Conflicting details and dates without an explicit event year are not added as dated starts. Confirm with the organizer."
   },
@@ -2766,7 +3525,7 @@
       "details": "The organizer describes point leaders qualifying for a cash-prize Main Event. Chips have no cash value. No guaranteed nightly cash payout or October prize total is claimed here."
     },
     "schedule": {
-      "text": "Official dated listings confirm October 29 and November 5, 2026 at 18:30 Kenosha local time. Their event bodies still mention March; confirm operation before travelling. No dates are generated from recurrence.",
+      "text": "The 58 Below calendar lists December 17, 24 and 31, 2026 at 18:30 local time in Kenosha. Check directly with the venue before holiday travel.",
       "timezone": "America/Chicago",
       "endDate": null,
       "slots": [
@@ -2793,6 +3552,30 @@
           "time": "18:30",
           "timezone": "America/Chicago",
           "sourceId": "smokenaces-kenosha-2026-11-05"
+        },
+        {
+          "id": "smokenaces-wisconsin-2026-12-17-1830-58-below-kenosha-confirm-with-venue",
+          "date": "2026-12-17",
+          "time": "18:30",
+          "label": "58 Below, Kenosha — confirm with venue",
+          "timezone": "America/Chicago",
+          "sourceId": "smokenaces-kenosha-december-2026"
+        },
+        {
+          "id": "smokenaces-wisconsin-2026-12-24-1830-58-below-kenosha-confirm-with-venue",
+          "date": "2026-12-24",
+          "time": "18:30",
+          "label": "58 Below, Kenosha — confirm with venue",
+          "timezone": "America/Chicago",
+          "sourceId": "smokenaces-kenosha-december-2026"
+        },
+        {
+          "id": "smokenaces-wisconsin-2026-12-31-1830-58-below-kenosha-confirm-with-venue",
+          "date": "2026-12-31",
+          "time": "18:30",
+          "label": "58 Below, Kenosha — confirm with venue",
+          "timezone": "America/Chicago",
+          "sourceId": "smokenaces-kenosha-december-2026"
         }
       ]
     },
@@ -2808,6 +3591,12 @@
     ],
     "officialLinks": [
       {
+        "url": "https://www.58below.com/events/",
+        "label": "58 Below venue calendar",
+        "sourceId": "smokenaces-kenosha-december-2026",
+        "kind": "schedule"
+      },
+      {
         "label": "Official league entry and qualification rules",
         "url": "https://smokenacespoker.com/rules/",
         "kind": "rules",
@@ -2818,24 +3607,6 @@
         "url": "https://smokenacespoker.com/where/",
         "kind": "explanation",
         "sourceId": "smokenaces-locations"
-      },
-      {
-        "label": "58 Below official dated event listing",
-        "url": "https://www.58below.com/event/smoken-aces-poker-league-tournament-at-58-below/2026-10-15/",
-        "kind": "schedule",
-        "sourceId": "smokenaces-kenosha-calendar"
-      },
-      {
-        "label": "58 Below official 2026-10-29 listing",
-        "url": "https://www.58below.com/event/smoken-aces-poker-league-tournament-at-58-below/2026-10-29/",
-        "kind": "schedule",
-        "sourceId": "smokenaces-kenosha-2026-10-29"
-      },
-      {
-        "label": "58 Below official 2026-11-05 listing",
-        "url": "https://www.58below.com/event/smoken-aces-poker-league-tournament-at-58-below/2026-11-05/",
-        "kind": "schedule",
-        "sourceId": "smokenaces-kenosha-2026-11-05"
       }
     ],
     "sourceIds": [
@@ -2843,11 +3614,12 @@
       "smokenaces-locations",
       "smokenaces-kenosha-calendar",
       "smokenaces-kenosha-2026-10-29",
-      "smokenaces-kenosha-2026-11-05"
+      "smokenaces-kenosha-2026-11-05",
+      "smokenaces-kenosha-december-2026"
     ],
-    "checkedAt": "2026-10-17T05:03:33.572669Z",
-    "updatedAt": "2026-10-17T05:04:25.062706Z",
-    "reviewNote": "The dated venue pages reuse March promotional copy. Dates and times are explicit; current prizes and bonus offers need venue confirmation."
+    "checkedAt": "2026-12-13T15:22:27Z",
+    "updatedAt": "2026-12-13T15:34:09Z",
+    "reviewNote": "Dated listings reuse March promotional text. Confirm holiday availability, prize terms and bonuses with the venue."
   },
   {
     "id": "pub-poker-championship-north-carolina",
@@ -2924,7 +3696,7 @@
       "ppc-charlotte-about",
       "ppc-charlotte-locations"
     ],
-    "checkedAt": "2026-10-22T04:58:47.433393Z",
+    "checkedAt": "2026-12-13T15:22:30Z",
     "updatedAt": "2026-10-19T07:19:00.100003Z",
     "reviewNote": "Age, venue spending requirements and current prize amounts need host confirmation. The website’s separate Registration link returned 404; ordinary-game arrival instructions remain available on About."
   },
@@ -3054,7 +3826,7 @@
     "sourceIds": [
       "party-anniversary-2026-rules"
     ],
-    "checkedAt": "2026-11-02T05:02:46.304869Z",
+    "checkedAt": "2026-12-13T15:34:09Z",
     "updatedAt": "2026-11-02T05:02:46.304869Z",
     "reviewNote": null
   },

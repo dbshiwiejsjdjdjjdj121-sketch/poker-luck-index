@@ -15,7 +15,7 @@ export type Festival = {
   venue: { name: string; address: string | null; url: string | null };
   status: "scheduled" | "postponed" | "cancelled";
   description: string; registration: string | null; registrationUrl: string;
-  scheduleUrl: string; scheduleCoverage: string; sourceIds: string[];
+  scheduleUrl: string; scheduleKind?: "reschedule-notice"; scheduleCoverage: string; sourceIds: string[];
   checkedAt: string; updatedAt: string; reviewNote: string | null;
   changes: { date: string; text: string }[]; tournaments: Tournament[];
 };
@@ -39,7 +39,7 @@ export type Filters = { q?: string; from?: string; to?: string; country?: string
 
 export type FreerollSlot = {
   id: string; label: string; date: string; time: string | null;
-  timezone: string; sourceId: string;
+  timezone: string; sourceId: string; usState?: string;
 };
 export type Freeroll = {
   id: string; slug: string; title: string; brand: string;

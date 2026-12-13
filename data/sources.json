@@ -186,7 +186,7 @@
     "title": "WSOP Paradise 2026 — official event page",
     "url": "https://www.wsop.com/tournaments/2026-wsop-paradise/",
     "kind": "schedule",
-    "checkedAt": "2026-10-30T05:14:06.334136Z"
+    "checkedAt": "2026-12-13T15:34:09Z"
   },
   {
     "id": "paradise-airport",
@@ -291,7 +291,7 @@
     "title": "EPT Prague 2026 — official event page",
     "url": "https://www.pokerstarslive.com/ept/prague/",
     "kind": "schedule",
-    "checkedAt": "2026-10-03T05:10:54Z"
+    "checkedAt": "2026-12-13T15:22:13Z"
   },
   {
     "id": "prague-airport",
@@ -526,10 +526,10 @@
   },
   {
     "id": "scottsdale-2026-schedule",
-    "title": "WSOP Circuit Talking Stick 2026 — official event page",
-    "url": "https://www.wsop.com/tournaments/wsop-circuit-talking-stick/",
+    "title": "WSOP and Talking Stick Resort — official rescheduling notice (PDF)",
     "kind": "schedule",
-    "checkedAt": "2026-09-30T05:20:09Z"
+    "url": "https://www.talkingstickresort.com/media/hpkhrnaj/wsop-press-release-flyer.pdf",
+    "checkedAt": "2026-12-13T15:37:28Z"
   },
   {
     "id": "elgin-2026-schedule",
@@ -711,7 +711,7 @@
     "title": "WSOP Super Circuit LATAM 2027 — official announcement",
     "url": "https://www.wsop.com/tournaments/wsop-super-circuit-latam/",
     "kind": "schedule",
-    "checkedAt": "2026-11-03T05:03:55.480038Z"
+    "checkedAt": "2026-12-13T15:34:09Z"
   },
   {
     "id": "punta-cana-resort",
@@ -823,7 +823,7 @@
     "title": "BSOP — official upcoming stops",
     "url": "https://bsop.com.br/proximas-etapas/",
     "kind": "organizer",
-    "checkedAt": "2026-10-02T05:22:15Z"
+    "checkedAt": "2026-12-13T15:23:25Z"
   },
   {
     "id": "bsop-millions-2026-info",
@@ -837,7 +837,7 @@
     "title": "BSOP Summer 2027 — official dates and resort information",
     "url": "https://bsop.com.br/summer/",
     "kind": "schedule",
-    "checkedAt": "2026-10-02T05:22:15Z"
+    "checkedAt": "2026-12-13T15:23:25Z"
   },
   {
     "id": "triton-cyprus-2026-announcement",
@@ -865,7 +865,7 @@
     "title": "The Venetian Resort — poker room location",
     "url": "https://www.venetianlasvegas.com/resort/casino/poker.html",
     "kind": "travel",
-    "checkedAt": "2026-10-29T06:14:05Z"
+    "checkedAt": "2026-12-13T15:22:12Z"
   },
   {
     "id": "venetian-poker-rates-2026",
@@ -956,70 +956,70 @@
     "title": "PokerStars.fr — Stars Freerolls",
     "url": "https://www.pokerstars.fr/en/poker/free/freerolls/",
     "kind": "organizer",
-    "checkedAt": "2026-10-02T05:22:15Z"
+    "checkedAt": "2026-12-13T15:22:14Z"
   },
   {
     "id": "freeroll-stars-help",
     "title": "PokerStars — freeroll tournament help",
     "url": "https://www.pokerstars.com/is/help/articles/finding-freerolls-fr/10918/?ooac=1",
     "kind": "organizer",
-    "checkedAt": "2026-10-02T05:22:15Z"
+    "checkedAt": "2026-12-13T15:22:14Z"
   },
   {
     "id": "freeroll-party-offer",
     "title": "PartyPoker — Round-the-Clock terms",
     "url": "https://www.partypoker.com/en/poker/offers/round-the-clock-freerolls",
     "kind": "organizer",
-    "checkedAt": "2026-10-02T05:22:15Z"
+    "checkedAt": "2026-12-13T15:34:09Z"
   },
   {
     "id": "freeroll-party-help",
     "title": "PartyPoker — free poker eligibility",
     "url": "https://www.partypoker.com/en/poker/how-to-play/software/free-poker",
     "kind": "organizer",
-    "checkedAt": "2026-10-02T05:22:15Z"
+    "checkedAt": "2026-12-13T15:34:09Z"
   },
   {
     "id": "freeroll-888-offer",
     "title": "888poker — 24/7 Freerolls Festival",
     "url": "https://www.888poker.com/poker-promotions/24-7-freerolls-festival/",
     "kind": "organizer",
-    "checkedAt": "2026-10-03T05:10:54Z"
+    "checkedAt": "2026-12-13T15:22:15Z"
   },
   {
     "id": "freeroll-888-terms",
     "title": "888poker — 24/7 eligibility and rules",
     "url": "https://www.888poker.com/terms/24-7-freerolls-festival/",
     "kind": "organizer",
-    "checkedAt": "2026-10-03T05:10:54Z"
+    "checkedAt": "2026-12-13T15:22:15Z"
   },
   {
     "id": "freeroll-atlanta-schedule",
     "title": "Freeroll Atlanta — dated schedule",
     "url": "https://www.freerollatlanta.com/schedule-2/",
     "kind": "organizer",
-    "checkedAt": "2026-10-15T07:11:49.781141Z"
+    "checkedAt": "2026-12-13T15:22:17Z"
   },
   {
     "id": "freeroll-atlanta-rules",
     "title": "Freeroll Atlanta — rules and spending conditions",
     "url": "https://www.freerollatlanta.com/rules/",
     "kind": "organizer",
-    "checkedAt": "2026-10-15T07:11:49.515106Z"
+    "checkedAt": "2026-12-13T15:22:16Z"
   },
   {
     "id": "freeroll-atlanta-welcome",
     "title": "Freeroll Atlanta — player introduction",
     "url": "https://www.freerollatlanta.com/welcome-to-freeroll-atlanta-poker/",
     "kind": "organizer",
-    "checkedAt": "2026-10-15T07:11:49.529577Z"
+    "checkedAt": "2026-12-13T15:22:16Z"
   },
   {
     "id": "freeroll-atlanta-prizes",
     "title": "Freeroll Atlanta — prizes",
     "url": "https://www.freerollatlanta.com/prizes/",
     "kind": "organizer",
-    "checkedAt": "2026-10-15T07:11:49.661762Z"
+    "checkedAt": "2026-12-13T15:22:16Z"
   },
   {
     "id": "wynn-world-2026-announcement",
@@ -1054,14 +1054,14 @@
     "title": "WPT World Championship 2026 — official festival schedule PDF",
     "url": "https://wptmedia-mig.s3.amazonaws.com/wp-content/uploads/2026/09/WPT-World-Championship-Festival-Schedule-Season-24.pdf",
     "kind": "schedule",
-    "checkedAt": "2026-10-03T05:10:54Z"
+    "checkedAt": "2026-12-13T15:34:09Z"
   },
   {
     "id": "wynn-world-2026-hotel",
     "title": "WPT World Championship 2026 — official Wynn and Encore hotel offer",
     "url": "https://book.passkey.com/go/WPT2026",
     "kind": "travel",
-    "checkedAt": "2026-10-03T05:10:54Z"
+    "checkedAt": "2026-12-13T15:22:19Z"
   },
   {
     "id": "wynn-poker-room",
@@ -1138,14 +1138,14 @@
     "title": "Riverchasers — live league and membership",
     "url": "https://www.riverchasers.com/",
     "kind": "organizer",
-    "checkedAt": "2026-10-03T05:10:54Z"
+    "checkedAt": "2026-12-13T15:22:18Z"
   },
   {
     "id": "riverchasers-bpo",
     "title": "Bar Poker Open — Riverchasers venue calendar",
     "url": "https://barpokeropen.com/leagues/riverchasers",
     "kind": "schedule",
-    "checkedAt": "2026-10-03T05:10:54Z"
+    "checkedAt": "2026-12-13T15:22:18Z"
   },
   {
     "id": "riverchasers-season40",
@@ -1215,7 +1215,7 @@
     "title": "Venetian DeepStack festival calendar",
     "url": "https://www.venetianlasvegas.com/resort/casino/poker/deepstack-extravaganza-poker-tournament.html",
     "kind": "schedule",
-    "checkedAt": "2026-10-07T04:21:35Z"
+    "checkedAt": "2026-12-13T15:22:18Z"
   },
   {
     "id": "venetian-dse-iii-2026-schedule",
@@ -1243,21 +1243,21 @@
     "title": "Free Poker Network participation terms",
     "url": "https://freepokernetwork.com/terms-of-services",
     "kind": "organizer",
-    "checkedAt": "2026-10-07T04:21:24Z"
+    "checkedAt": "2026-12-13T15:22:19Z"
   },
   {
     "id": "fpn-regions",
     "title": "Free Poker Network official regional directory",
     "url": "https://freepokernetwork.com/regions",
     "kind": "organizer",
-    "checkedAt": "2026-10-07T04:21:27Z"
+    "checkedAt": "2026-12-13T15:22:21Z"
   },
   {
     "id": "fpn-about",
     "title": "Free Poker Network league explanation",
     "url": "https://freepokernetwork.com/about-us",
     "kind": "organizer",
-    "checkedAt": "2026-10-07T04:21:25Z"
+    "checkedAt": "2026-12-13T15:22:20Z"
   },
   {
     "id": "gukpt-2026-calendar",
@@ -1348,28 +1348,28 @@
     "title": "World Tavern Poker — live league introduction and game finder",
     "url": "https://www.worldtavernpoker.info/poker-info-page",
     "kind": "organizer",
-    "checkedAt": "2026-10-03T05:10:54Z"
+    "checkedAt": "2026-12-13T15:22:23Z"
   },
   {
     "id": "wtp-live-rules",
     "title": "World Tavern Poker — current league rules guide",
     "url": "https://www.worldtavernpoker.info/world-tavern-poker-rules-guide",
     "kind": "organizer",
-    "checkedAt": "2026-10-03T05:10:54Z"
+    "checkedAt": "2026-12-13T15:22:21Z"
   },
   {
     "id": "wtp-live-complete-rules",
     "title": "World Tavern Poker — age, venue policies and registration",
     "url": "https://www.worldtavernpoker.info/complete-rule-guide",
     "kind": "organizer",
-    "checkedAt": "2026-10-03T05:10:54Z"
+    "checkedAt": "2026-12-13T15:22:22Z"
   },
   {
     "id": "wtp-live-regions",
     "title": "World Tavern Poker — regional coverage and qualification",
     "url": "https://www.worldtavernpoker.info/regional-champs",
     "kind": "organizer",
-    "checkedAt": "2026-10-03T05:10:54Z"
+    "checkedAt": "2026-12-13T15:22:21Z"
   },
   {
     "id": "rosario-2026-wsop",
@@ -1467,21 +1467,21 @@
     "title": "World Free Poker — New Jersey venues and notices",
     "url": "https://www.worldfreepoker.com/poker-schedule.html",
     "kind": "schedule",
-    "checkedAt": "2026-10-26T06:48:24.586785Z"
+    "checkedAt": "2026-12-13T15:22:21Z"
   },
   {
     "id": "wfp-nj-faq",
     "title": "World Free Poker — entry costs, age and registration",
     "url": "https://www.worldfreepoker.com/poker-faq.html",
     "kind": "organizer",
-    "checkedAt": "2026-10-26T06:48:24.586785Z"
+    "checkedAt": "2026-12-13T15:22:22Z"
   },
   {
     "id": "wfp-nj-scoring",
     "title": "World Free Poker — finals qualification and receipt points",
     "url": "https://www.worldfreepoker.com/poker-scores-online.html",
     "kind": "organizer",
-    "checkedAt": "2026-10-26T06:48:24.586785Z"
+    "checkedAt": "2026-12-13T15:22:22Z"
   },
   {
     "id": "bicycle-calendar",
@@ -1537,35 +1537,35 @@
     "title": "GGPoker UK — Daily Freeroll ticket qualification",
     "url": "https://help.ggpoker.co.uk/article/Weekly-Freeroll---Daily-Freeroll-Questions-UK",
     "kind": "organizer",
-    "checkedAt": "2026-10-02T05:22:15Z"
+    "checkedAt": "2026-12-13T15:34:09Z"
   },
   {
     "id": "gg-uk-weekly-freeroll",
     "title": "GGPoker UK — Weekly Freeroll qualification and rewards",
     "url": "https://help.ggpoker.co.uk/article/Weekly-Freeroll---Weekly-Freeroll-Questions-UK",
     "kind": "organizer",
-    "checkedAt": "2026-10-02T05:22:15Z"
+    "checkedAt": "2026-12-13T15:34:09Z"
   },
   {
     "id": "gg-uk-house-rules",
     "title": "GGPoker UK — age and regional access rules",
     "url": "https://ggpoker.co.uk/house-rules/",
     "kind": "organizer",
-    "checkedAt": "2026-10-02T05:22:15Z"
+    "checkedAt": "2026-12-13T15:22:24Z"
   },
   {
     "id": "redtooth-tavern-online",
     "title": "Redtooth — online Tavern program and prize routes",
     "url": "https://www.redtoothpoker.com/online",
     "kind": "organizer",
-    "checkedAt": "2026-10-03T05:10:54Z"
+    "checkedAt": "2026-12-13T15:22:25Z"
   },
   {
     "id": "redtooth-tavern-terms",
     "title": "Redtooth — membership, final qualification and fees",
     "url": "https://www.redtoothpoker.com/terms",
     "kind": "organizer",
-    "checkedAt": "2026-10-03T05:10:54Z"
+    "checkedAt": "2026-12-13T15:22:24Z"
   },
   {
     "id": "irish-marrakech-2026-announcement",
@@ -1642,28 +1642,28 @@
     "title": "PokerStars Live Manila: official major tournament calendar",
     "url": "https://www.pokerstarslivemanila.com/tournaments/",
     "kind": "schedule",
-    "checkedAt": "2026-10-08T05:22:12.532886Z"
+    "checkedAt": "2026-12-13T15:23:25Z"
   },
   {
     "id": "pokerstars-manila-venue",
     "title": "PokerStars Live Manila: Okada venue and admission",
     "url": "https://www.pokerstarslivemanila.com/venue/",
     "kind": "organizer",
-    "checkedAt": "2026-10-08T05:22:12.751485Z"
+    "checkedAt": "2026-12-13T15:23:26Z"
   },
   {
     "id": "maverick-mi-faq",
     "title": "Maverick Poker League: free entry, age and rewards FAQ",
     "url": "https://maverickpokerleague.com/faq/",
     "kind": "organizer",
-    "checkedAt": "2026-10-22T04:58:43.229668Z"
+    "checkedAt": "2026-12-13T15:22:25Z"
   },
   {
     "id": "maverick-mi-locations",
     "title": "Maverick Poker League: Michigan venues, timetable and league rules",
     "url": "https://maverickpokerleague.com/locations",
     "kind": "schedule",
-    "checkedAt": "2026-10-22T04:58:42.769406Z"
+    "checkedAt": "2026-12-13T15:22:25Z"
   },
   {
     "id": "apat-malta-oct-2026-schedule",
@@ -1677,28 +1677,28 @@
     "title": "Not Quite Vegas — eligibility, costs and league rules",
     "url": "https://notquitevegas.net/rules",
     "kind": "organizer",
-    "checkedAt": "2026-10-31T05:09:12.537230Z"
+    "checkedAt": "2026-12-13T15:34:09Z"
   },
   {
     "id": "nqv-florida-home",
     "title": "Not Quite Vegas — Florida venues and current notices",
     "url": "https://notquitevegas.net/",
     "kind": "schedule",
-    "checkedAt": "2026-10-31T05:09:12.537230Z"
+    "checkedAt": "2026-12-13T15:34:09Z"
   },
   {
     "id": "straight-flush-mn-rules",
     "title": "Straight Flush — Minnesota free bar poker rules",
     "url": "https://sfpokertour.com/rules-play/",
     "kind": "organizer",
-    "checkedAt": "2026-10-31T05:09:12.537230Z"
+    "checkedAt": "2026-12-13T15:22:28Z"
   },
   {
     "id": "straight-flush-mn-calendar",
     "title": "Straight Flush — dated calendar and cancellation notices",
     "url": "https://sfpokertour.com/",
     "kind": "schedule",
-    "checkedAt": "2026-10-31T05:09:12.537230Z"
+    "checkedAt": "2026-12-13T15:22:27Z"
   },
   {
     "id": "apat-reading-2026-schedule",
@@ -1740,63 +1740,63 @@
     "title": "All In Atlanta — weekly games, rules and eligibility",
     "url": "https://allinatlanta.com/",
     "kind": "organizer",
-    "checkedAt": "2026-10-07T04:21:41Z"
+    "checkedAt": "2026-12-13T15:22:26Z"
   },
   {
     "id": "apt-jeju-classic-2027-events",
     "title": "APT Jeju Classic 2027 — official festival dates and selected main-event schedule",
     "url": "https://www.theasianpokertour.com/series/apt-jeju-classic-south-korea-2027/events",
     "kind": "schedule",
-    "checkedAt": "2026-10-08T05:24:14.357579Z"
+    "checkedAt": "2026-12-13T15:23:27Z"
   },
   {
     "id": "apt-jeju-classic-2027-info",
     "title": "APT Jeju Classic 2027 — official venue, entry and hotel information",
     "url": "https://www.theasianpokertour.com/series/apt-jeju-classic-south-korea-2027/info",
     "kind": "organizer",
-    "checkedAt": "2026-10-08T05:24:15.219195Z"
+    "checkedAt": "2026-12-13T15:23:26Z"
   },
   {
     "id": "florida-free-home",
     "title": "Florida Free Poker — official venues and current program",
     "url": "https://floridafreepoker.net/",
     "kind": "organizer",
-    "checkedAt": "2026-10-30T05:10:22.107147Z"
+    "checkedAt": "2026-12-13T15:22:29Z"
   },
   {
     "id": "florida-free-rules",
     "title": "Florida Free Poker — game rules and purchase bonuses",
     "url": "https://floridafreepoker.net/policies-rules-safety/",
     "kind": "organizer",
-    "checkedAt": "2026-10-30T05:10:22.107147Z"
+    "checkedAt": "2026-12-13T15:22:29Z"
   },
   {
     "id": "florida-free-tournaments",
     "title": "Florida Free Poker — championship eligibility",
     "url": "https://floridafreepoker.net/tournament-information/",
     "kind": "schedule",
-    "checkedAt": "2026-10-30T05:10:22.107147Z"
+    "checkedAt": "2026-12-13T15:22:29Z"
   },
   {
     "id": "dpf-2027-info",
     "title": "Dublin Poker Festival 2027 official overview",
     "url": "https://dublinpokerfestival.squarespace.com/",
     "kind": "organizer",
-    "checkedAt": "2026-10-10T05:33:51.662089Z"
+    "checkedAt": "2026-12-13T15:23:27Z"
   },
   {
     "id": "dpf-2027-schedule",
     "title": "Dublin Poker Festival 2027 schedule and conditions",
     "url": "https://dublinpokerfestival.squarespace.com/schedule",
     "kind": "schedule",
-    "checkedAt": "2026-10-10T05:33:51.662089Z"
+    "checkedAt": "2026-12-13T15:23:27Z"
   },
   {
     "id": "dublin-bonnington",
     "title": "Bonnington Dublin hotel, location and dining",
     "url": "https://www.bonningtondublin.com/",
     "kind": "travel",
-    "checkedAt": "2026-10-10T05:33:51.662089Z"
+    "checkedAt": "2026-12-13T15:23:28Z"
   },
   {
     "id": "irish-dublin-2027-about",
@@ -1838,35 +1838,35 @@
     "title": "Smoke’n Aces official league rules",
     "url": "https://smokenacespoker.com/rules/",
     "kind": "organizer",
-    "checkedAt": "2026-10-17T05:03:33.572669Z"
+    "checkedAt": "2026-12-13T15:22:27Z"
   },
   {
     "id": "smokenaces-locations",
     "title": "Smoke’n Aces official location finder",
     "url": "https://smokenacespoker.com/where/",
     "kind": "organizer",
-    "checkedAt": "2026-10-17T05:03:34.071790Z"
+    "checkedAt": "2026-12-13T15:22:27Z"
   },
   {
     "id": "smokenaces-kenosha-calendar",
     "title": "58 Below — October 15, 2026 poker event",
     "url": "https://www.58below.com/event/smoken-aces-poker-league-tournament-at-58-below/2026-10-15/",
     "kind": "schedule",
-    "checkedAt": "2026-10-17T05:03:34.499611Z"
+    "checkedAt": "2026-12-13T15:22:28Z"
   },
   {
     "id": "festival-bratislava-2027",
     "title": "The Festival Bratislava 2027 official announcement",
     "url": "https://www.thefestival.com/news/the-festival-is-coming-back-to-bratislava-in-2027",
     "kind": "organizer",
-    "checkedAt": "2026-10-12T05:07:38.206095+00:00"
+    "checkedAt": "2026-12-13T15:23:28Z"
   },
   {
     "id": "bratislava-banco",
     "title": "Banco Casino Bratislava official venue information",
     "url": "https://www.bancocasino.sk/ba/en",
     "kind": "travel",
-    "checkedAt": "2026-10-12T05:07:38.206095+00:00"
+    "checkedAt": "2026-12-13T15:23:28Z"
   },
   {
     "id": "bratislava-airport",
@@ -1929,14 +1929,14 @@
     "title": "58 Below official poker listing 2026-10-29",
     "url": "https://www.58below.com/event/smoken-aces-poker-league-tournament-at-58-below/2026-10-29/",
     "kind": "schedule",
-    "checkedAt": "2026-10-17T05:04:25.062706Z"
+    "checkedAt": "2026-12-13T15:22:28Z"
   },
   {
     "id": "smokenaces-kenosha-2026-11-05",
     "title": "58 Below official poker listing 2026-11-05",
     "url": "https://www.58below.com/event/smoken-aces-poker-league-tournament-at-58-below/2026-11-05/",
     "kind": "schedule",
-    "checkedAt": "2026-10-17T05:04:25.062706Z"
+    "checkedAt": "2026-12-13T15:22:29Z"
   },
   {
     "id": "dublin-winter-2026-official",
@@ -1950,7 +1950,7 @@
     "title": "Green Isle Hotel official accommodation and dining",
     "url": "https://greenislehotel.com/",
     "kind": "travel",
-    "checkedAt": "2026-10-18T06:18:31.568937Z"
+    "checkedAt": "2026-12-13T15:22:29Z"
   },
   {
     "id": "dublin-green-isle-transport",
@@ -1971,21 +1971,21 @@
     "title": "Pub Poker Championship current season and weekly schedule",
     "url": "https://pubpokerchampionship.org/",
     "kind": "schedule",
-    "checkedAt": "2026-10-22T04:58:48.969724Z"
+    "checkedAt": "2026-12-13T15:22:30Z"
   },
   {
     "id": "ppc-charlotte-about",
     "title": "Pub Poker Championship free entry and qualification",
     "url": "https://pubpokerchampionship.org/index.php/home/about/",
     "kind": "organizer",
-    "checkedAt": "2026-10-22T04:58:47.433393Z"
+    "checkedAt": "2026-12-13T15:22:30Z"
   },
   {
     "id": "ppc-charlotte-locations",
     "title": "Pub Poker Championship Charlotte venues",
     "url": "https://pubpokerchampionship.org/index.php/home/locations/",
     "kind": "organizer",
-    "checkedAt": "2026-10-22T04:58:47.966300Z"
+    "checkedAt": "2026-12-13T15:22:31Z"
   },
   {
     "id": "wpt-taiwan-2027-announcement",
@@ -2006,14 +2006,14 @@
     "title": "Merit Western Series 2027 official dates and selected structures",
     "url": "https://meritpoker.com/event/western-series-11-22-january/",
     "kind": "schedule",
-    "checkedAt": "2026-10-21T05:02:27.823647Z"
+    "checkedAt": "2026-12-13T15:22:32Z"
   },
   {
     "id": "galway-2027-official",
     "title": "Galway Poker Festival 2027 official dates and selected entries",
     "url": "https://irishpokertour.com/poker-festivals/galway-poker-festival-2027/",
     "kind": "schedule",
-    "checkedAt": "2026-10-22T05:02:38.978705Z"
+    "checkedAt": "2026-12-13T15:22:32Z"
   },
   {
     "id": "galmont-hotel",
@@ -2027,21 +2027,21 @@
     "title": "The Galmont official location and directions",
     "url": "https://www.thegalmont.com/home/location/",
     "kind": "travel",
-    "checkedAt": "2026-10-22T05:03:55.968183Z"
+    "checkedAt": "2026-12-13T15:22:32Z"
   },
   {
     "id": "capt-seefeld-2027-official",
     "title": "CAPT Seefeld 2027 official overview",
     "url": "https://www.casinos.at/casinos/seefeld/spiel/poker/capt-seefeld",
     "kind": "organizer",
-    "checkedAt": "2026-10-24T05:04:41.327729Z"
+    "checkedAt": "2026-12-13T15:22:33Z"
   },
   {
     "id": "capt-seefeld-2027-schedule",
     "title": "CAPT Seefeld 2027 selected schedule evidence",
     "url": "https://www.casinos.at/fileadmin/00_Casinos/11_Casinos/09_Seefeld/03_Poker/2027_Poker/CAPT_012027/Turnierplan_CAPT_2027.pdf",
     "kind": "schedule",
-    "checkedAt": "2026-10-24T05:04:41.327729Z"
+    "checkedAt": "2026-12-13T15:34:09Z"
   },
   {
     "id": "mgm-detroit-appreciation-2026",
@@ -2055,28 +2055,28 @@
     "title": "PokerStars Open Campione 2027 official dates and venue",
     "url": "https://www.pokerstarslive.com/pokerstarsopen/campione/",
     "kind": "schedule",
-    "checkedAt": "2026-10-26T06:38:34.784432Z"
+    "checkedAt": "2026-12-13T15:22:33Z"
   },
   {
     "id": "apt-taipei-2027-official",
     "title": "APT Taipei 2027 official dates and venue",
     "url": "https://www.theasianpokertour.com/series/apt-taipei-taiwan-2027/events",
     "kind": "schedule",
-    "checkedAt": "2026-10-26T06:38:34.784432Z"
+    "checkedAt": "2026-12-13T15:23:29Z"
   },
   {
     "id": "apt-taipei-2027-info",
     "title": "APT Taipei 2027 official entry requirements",
     "url": "https://www.theasianpokertour.com/series/apt-taipei-taiwan-2027/info",
     "kind": "organizer",
-    "checkedAt": "2026-10-26T06:38:34.784432Z"
+    "checkedAt": "2026-12-13T15:23:29Z"
   },
   {
     "id": "venetian-nye-2026-schedule",
     "title": "Venetian DeepStack Extravaganza NYE 2026–2027 official schedule",
     "url": "https://www.venetianlasvegas.com/resort/casino/poker/deepstack-extravaganza-poker-tournament/dse-dec-2026.html",
     "kind": "schedule",
-    "checkedAt": "2026-10-29T06:14:05Z"
+    "checkedAt": "2026-12-13T15:22:33Z"
   },
   {
     "id": "bps200-november-2026-organizer",
@@ -2097,7 +2097,7 @@
     "title": "CAPT Innsbruck November 2026 — official information",
     "url": "https://www.casinos.at/casinos/innsbruck/spiel/poker/capt-innsbruck",
     "kind": "schedule",
-    "checkedAt": "2026-10-31T05:06:20.698519Z"
+    "checkedAt": "2026-12-13T15:23:30Z"
   },
   {
     "id": "capt-innsbruck-nov-2026-pdf",
@@ -2111,7 +2111,7 @@
     "title": "CAPT — official tour calendar",
     "url": "https://www.casinos.at/en/games/poker/capt",
     "kind": "schedule",
-    "checkedAt": "2026-11-02T05:01:05.402808Z"
+    "checkedAt": "2026-12-13T15:23:30Z"
   },
   {
     "id": "borgata-fall-2026-official",
@@ -2132,42 +2132,42 @@
     "title": "Casino Linz — contact, arrival and parking",
     "url": "https://www.casinos.at/en/casinos/linz/contact-opening-hours",
     "kind": "travel",
-    "checkedAt": "2026-11-01T05:03:51.044609+00:00"
+    "checkedAt": "2026-12-13T15:23:30Z"
   },
   {
     "id": "velden-visitor",
     "title": "Casino Velden — official visitor information",
     "url": "https://www.casinos.at/en/casinos/velden/contact-opening-hours",
     "kind": "travel",
-    "checkedAt": "2026-11-02T05:01:05.402808Z"
+    "checkedAt": "2026-12-13T15:23:30Z"
   },
   {
     "id": "salzburg-visitor",
     "title": "Casino Salzburg — official visitor information",
     "url": "https://www.casinos.at/en/casinos/salzburg/contact-opening-hours",
     "kind": "travel",
-    "checkedAt": "2026-11-02T05:01:05.402808Z"
+    "checkedAt": "2026-12-13T15:23:30Z"
   },
   {
     "id": "party-anniversary-2026-rules",
     "title": "PartyPoker 2026 Loyalty Card — official promotion rules",
     "url": "https://www.partypoker.com/en/poker/p/party-poker-tour-2026/Loyalty-Card",
     "kind": "organizer",
-    "checkedAt": "2026-11-02T05:02:46.304869Z"
+    "checkedAt": "2026-12-13T15:34:09Z"
   },
   {
     "id": "banco-masters-47-2027",
     "title": "Banco Casino Masters #47 — official 2027 announcement",
     "url": "https://www.bancocasino.sk/ba/en/event/banco-casino-masters-47-kicks-2027-style-eu250000-main-event-just-eu170",
     "kind": "organizer",
-    "checkedAt": "2026-11-04T05:02:45.163919+00:00"
+    "checkedAt": "2026-12-13T15:22:35Z"
   },
   {
     "id": "salzburg-new-year-2027",
     "title": "Casino Salzburg — 2027 Poker New Year festival",
     "url": "https://www.casinos.at/en/casinos/salzburg/games/poker/poker-new-years-festival",
     "kind": "organizer",
-    "checkedAt": "2026-11-05T04:58:06.477092+00:00"
+    "checkedAt": "2026-12-13T15:22:35Z"
   },
   {
     "id": "sky-rewards-rules",
@@ -2195,14 +2195,14 @@
     "title": "Donegal Winter Festival official schedule",
     "url": "https://irishpokertour.com/poker-festivals/donegal-winter-festival/",
     "kind": "schedule",
-    "checkedAt": "2026-11-07T05:07:37.613620Z"
+    "checkedAt": "2026-12-13T15:23:31Z"
   },
   {
     "id": "letterkenny-radisson",
     "title": "Radisson Blu Letterkenny hotel",
     "url": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-letterkenny",
     "kind": "travel",
-    "checkedAt": "2026-11-07T05:07:37.613620Z"
+    "checkedAt": "2026-12-13T15:34:09Z"
   },
   {
     "id": "letterkenny-radisson-contact",
@@ -2230,7 +2230,7 @@
     "title": "IPT Final 2026 — Dublin January 2027 official schedule",
     "url": "https://irishpokertour.com/poker-festivals/ipt-final-2026/",
     "kind": "schedule",
-    "checkedAt": "2026-11-08T05:41:16.536580Z"
+    "checkedAt": "2026-12-13T15:22:35Z"
   },
   {
     "id": "eglinton-venue",
@@ -2238,5 +2238,26 @@
     "url": "https://irishpokertour.com/poker-venues/the-eglinton-casino/",
     "kind": "organizer",
     "checkedAt": "2026-11-08T05:41:16.536580Z"
+  },
+  {
+    "id": "riverchasers-season40-championship",
+    "title": "Riverchasers — Season 40 qualification and championship rules",
+    "url": "https://www.riverchasers.com/news/season40championship",
+    "kind": "organizer",
+    "checkedAt": "2026-12-13T15:34:09Z"
+  },
+  {
+    "id": "smokenaces-kenosha-december-2026",
+    "title": "58 Below — December 2026 venue calendar",
+    "url": "https://www.58below.com/events/",
+    "kind": "schedule",
+    "checkedAt": "2026-12-13T15:31:25Z"
+  },
+  {
+    "id": "talking-stick-arena-room",
+    "title": "Talking Stick Resort — Arena Poker Room",
+    "kind": "organizer",
+    "url": "https://www.talkingstickresort.com/phoenix-scottsdale-casino/poker/",
+    "checkedAt": "2026-12-13T15:37:28Z"
   }
 ]

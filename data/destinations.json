@@ -1117,12 +1117,12 @@
     "city": "Scottsdale",
     "slug": "scottsdale",
     "region": "North America",
-    "intro": "Find the confirmed festival dates and official entry points for Scottsdale. Specific airport transfers, accommodation choices and dining details are still being verified.",
+    "intro": "The Arena Poker Room at Talking Stick Resort hosts the rescheduled Circuit stop. Confirm your arrival and accommodation directly with the resort.",
     "airport": {
       "title": "Arrival information pending",
       "detail": "Airport and transfer options have not yet been verified for this guide. Check the organizer’s venue information before arranging travel.",
-      "url": "https://www.wsop.com/tournaments/wsop-circuit-talking-stick/",
-      "sourceId": "scottsdale-2026-schedule"
+      "url": "https://www.talkingstickresort.com/phoenix-scottsdale-casino/poker/",
+      "sourceId": "talking-stick-arena-room"
     },
     "transport": [],
     "hotels": [],
@@ -1133,7 +1133,7 @@
         "us-tax"
       ]
     },
-    "updatedAt": "2026-09-07T05:15:28Z",
+    "updatedAt": "2026-12-13T15:37:28Z",
     "indexable": false
   },
   {

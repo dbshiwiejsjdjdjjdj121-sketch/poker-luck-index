@@ -1849,12 +1849,12 @@
     "registration": null,
     "registrationUrl": "https://www.wsop.com/tournaments/2026-wsop-paradise/",
     "scheduleUrl": "https://www.wsop.com/tournaments/2026-wsop-paradise/",
-    "scheduleCoverage": "A selection of headline and accessible events to help compare the trip. Follow the official link below for every tournament, flight and live registration detail.",
+    "scheduleCoverage": "WSOP lists the Super Main Event starting flights at noon and Flight 2BC on December 14 at noon. Check the structure for entry cutoffs. The series continues through December 17, when the USD 15,000 Last Chance is scheduled for noon.",
     "sourceIds": [
       "paradise-schedule"
     ],
-    "checkedAt": "2026-10-30T05:14:06.334136Z",
-    "updatedAt": "2026-10-30T05:14:06.334136Z",
+    "checkedAt": "2026-12-13T15:34:09Z",
+    "updatedAt": "2026-12-13T15:34:09Z",
     "reviewNote": null,
     "changes": [
       {
@@ -1864,6 +1864,10 @@
       {
         "date": "2026-10-30T05:14:06.334136Z",
         "text": "Corrected Super Main Event Flight B and Flight C starts on December 12 and 13 to 11:00 local time, matching the official schedule."
+      },
+      {
+        "date": "2026-12-13T15:34:09Z",
+        "text": "Updated the Super Main and Mystery Bounty flight times to the current WSOP schedule. Added the closing event window."
       }
     ],
     "tournaments": [
@@ -1893,7 +1897,7 @@
             "id": "12-2026-12-10-0",
             "label": "Flight A",
             "date": "2026-12-10",
-            "time": "11:00",
+            "time": "12:00",
             "kind": "entry"
           },
           {
@@ -1907,14 +1911,14 @@
             "id": "12-2026-12-12-2",
             "label": "Flight B",
             "date": "2026-12-12",
-            "time": "11:00",
+            "time": "12:00",
             "kind": "entry"
           },
           {
             "id": "12-2026-12-13-3",
             "label": "Flight C",
             "date": "2026-12-13",
-            "time": "11:00",
+            "time": "12:00",
             "kind": "entry"
           },
           {
@@ -1962,7 +1966,7 @@
             "id": "1-2026-12-02-1",
             "label": "Flight B",
             "date": "2026-12-02",
-            "time": "17:00",
+            "time": "19:00",
             "kind": "entry"
           },
           {
@@ -1976,7 +1980,7 @@
             "id": "1-2026-12-03-3",
             "label": "Flight D",
             "date": "2026-12-03",
-            "time": "17:00",
+            "time": "19:00",
             "kind": "entry"
           }
         ],
@@ -2837,7 +2841,7 @@
     "sourceIds": [
       "prague-schedule"
     ],
-    "checkedAt": "2026-10-03T05:10:54Z",
+    "checkedAt": "2026-12-13T15:22:13Z",
     "updatedAt": "2026-09-06T17:56:10+00:00",
     "reviewNote": null,
     "changes": [
@@ -4981,37 +4985,43 @@
   {
     "id": "scottsdale-2026",
     "slug": "wsop-circuit-talking-stick-2026",
-    "name": "WSOP Circuit Talking Stick 2026",
+    "name": "WSOP Circuit Talking Stick – May 2027",
     "tour": "WSOP Circuit",
     "destinationId": "united-states/scottsdale",
-    "startDate": "2026-11-05",
-    "endDate": "2026-11-16",
+    "startDate": "2027-05-13",
+    "endDate": "2027-05-24",
     "timezone": "America/Phoenix",
-    "dateNote": null,
+    "dateNote": "Rescheduled from November 2026. The May 2027 dates replace the original festival window.",
     "venue": {
-      "name": "Talking Stick Resort Hotel",
+      "name": "Arena Poker Room at Talking Stick Resort",
       "address": null,
-      "url": "https://www.wsop.com/tournaments/wsop-circuit-talking-stick/"
+      "url": "https://www.talkingstickresort.com/phoenix-scottsdale-casino/poker/"
     },
     "status": "scheduled",
-    "description": "Talking Stick Resort Hotel hosts this WSOP stop in Scottsdale. The organizer has confirmed the festival dates and venue; detailed buy-ins and travel options will be added as they are verified.",
-    "registration": null,
-    "registrationUrl": "https://www.wsop.com/tournaments/wsop-circuit-talking-stick/",
-    "scheduleUrl": "https://www.wsop.com/tournaments/wsop-circuit-talking-stick/",
-    "scheduleCoverage": "Festival dates and venue are confirmed. Individual buy-ins and structures are not yet verified in this overview; use the official event page below.",
+    "description": "WSOP and Talking Stick Resort moved the inaugural Scottsdale Circuit stop from November 2026 to May 13–24, 2027. The Arena Poker Room will host 18 ring events. Individual buy-ins remain unconfirmed here.",
+    "registration": "The rescheduling notice confirms the festival window only. Check with the Arena Poker Room for individual entry rules and availability.",
+    "registrationUrl": "https://www.talkingstickresort.com/phoenix-scottsdale-casino/poker/",
+    "scheduleUrl": "https://www.talkingstickresort.com/media/hpkhrnaj/wsop-press-release-flyer.pdf",
+    "scheduleCoverage": "The resort announced 18 ring events. The detailed schedule and individual entry times are pending.",
     "sourceIds": [
-      "scottsdale-2026-schedule"
+      "scottsdale-2026-schedule",
+      "talking-stick-arena-room"
     ],
-    "checkedAt": "2026-09-30T05:20:09Z",
-    "updatedAt": "2026-09-07T05:15:28Z",
+    "checkedAt": "2026-12-13T15:37:28Z",
+    "updatedAt": "2026-12-13T15:37:28Z",
     "reviewNote": null,
     "changes": [
       {
         "date": "2026-09-07T05:15:28Z",
         "text": "Overview added from the official organizer’s confirmed dates, venue and available event highlights."
+      },
+      {
+        "date": "2026-12-13T15:37:28Z",
+        "text": "The organizer rescheduled the original November 2026 stop to May 13–24, 2027. Replaced the retired event link with the joint announcement."
       }
     ],
-    "tournaments": []
+    "tournaments": [],
+    "scheduleKind": "reschedule-notice"
   },
   {
     "id": "elgin-2026",
@@ -6717,7 +6727,7 @@
     "registration": null,
     "reviewNote": null,
     "scheduleCoverage": "Selected main-event entry flights, opener and Mini Main only. The official schedule also labels later main-event sessions 2A, 2B and 2C; those are not presented here as additional starting flights.",
-    "checkedAt": "2026-11-03T05:03:55.480038Z",
+    "checkedAt": "2026-12-13T15:34:09Z",
     "updatedAt": "2026-11-03T05:03:55.480038Z",
     "changes": [
       {
@@ -7486,16 +7496,52 @@
     "dateNote": null,
     "registration": "BSOP lists event-cashier and GameID registration. Confirm the published tournament programme before choosing an entry or booking a satellite package.",
     "reviewNote": null,
-    "scheduleCoverage": "The organizer has not yet published the full tournament schedule. Buy-ins, guarantees and starting days remain unconfirmed.",
-    "checkedAt": "2026-10-02T05:22:15Z",
-    "updatedAt": "2026-09-09T05:17:08.345Z",
+    "scheduleCoverage": "The first Main Event flight is shown here. Check the official schedule for further flights and level lengths.",
+    "checkedAt": "2026-12-13T15:23:25Z",
+    "updatedAt": "2026-12-13T15:34:09Z",
     "changes": [
       {
         "date": "2026-09-09T05:17:08.345Z",
         "text": "Overview added with confirmed dates, venue, available highlights and official travel sources."
+      },
+      {
+        "date": "2026-12-13T15:34:09Z",
+        "text": "Added the BRL 5,000 Main Event and its first published starting flight."
       }
     ],
-    "tournaments": [],
+    "tournaments": [
+      {
+        "id": "event-16",
+        "slug": "event-16",
+        "number": "16",
+        "name": "BSOP Main Event",
+        "game": "Hold’em",
+        "category": "main",
+        "buyIn": {
+          "amount": 5000,
+          "currency": "BRL"
+        },
+        "fee": null,
+        "guarantee": null,
+        "startingStack": "30,000",
+        "levels": null,
+        "reentry": null,
+        "lateRegistration": null,
+        "endDate": "2027-01-28",
+        "sessions": [
+          {
+            "id": "event-16-start",
+            "label": "Day 1A",
+            "date": "2027-01-24",
+            "time": "14:00",
+            "kind": "entry"
+          }
+        ],
+        "sourceIds": [
+          "bsop-summer-2027-info"
+        ]
+      }
+    ],
     "id": "bsop-summer-2027",
     "slug": "bsop-summer-costa-do-sauipe-2027",
     "name": "BSOP Summer Costa do Sauípe 2027",
@@ -7509,7 +7555,7 @@
       "address": null,
       "url": "https://bsop.com.br/summer/"
     },
-    "description": "BSOP opens its 2027 season at Sauípe Resorts in Bahia. The January 22–30 festival dates are confirmed, while the complete tournament schedule and buy-ins are still to be announced.",
+    "description": "BSOP opens the 2027 season at Sauípe Resorts in Bahia from January 22 to 30. The BRL 5,000 Main Event runs January 24–28. Other highlights include Mystery Bounty and the BSOP Championship.",
     "registrationUrl": "https://bsop.com.br/summer/",
     "scheduleUrl": "https://bsop.com.br/summer/",
     "sourceIds": [
@@ -8002,10 +8048,10 @@
     },
     "status": "scheduled",
     "description": "Wynn hosts the WPT season finale with three distinct headline budgets: the USD 10,400 World Championship, USD 1,100 Prime Championship and USD 400 Super Gold Million. Prime advertises a USD 5 million guarantee; Super Gold Million advertises USD 3 million. The wider festival includes mixed games and satellites. Match your travel dates to the event you want to enter.",
-    "registration": "The official schedule requires players to be at least 21. Check structure sheets for fees and entry requirements. WPT links a dedicated Wynn and Encore hotel offer; its booking window differs from the festival dates, and the booking page lists a USD 45 daily resort fee plus tax. Confirm room availability and the total price directly.",
+    "registration": "Players must be at least 21. Check the event structure for late registration and fees. The dedicated Wynn and Encore booking page is closed to new reservations. Contact the hotel directly for availability or changes.",
     "registrationUrl": "https://www.worldpokertour.com/event/main-tour-wpt-world-championship-at-wynn-las-vegas-season-2026",
     "scheduleUrl": "https://wptmedia-mig.s3.amazonaws.com/wp-content/uploads/2026/09/WPT-World-Championship-Festival-Schedule-Season-24.pdf",
-    "scheduleCoverage": "Three selected headline events and their first published starts. Use the official festival PDF for every flight, side event, satellite and structure. Listed guarantees apply only to their named events.",
+    "scheduleCoverage": "The USD 10,400 Championship has three published starting flights. Check the festival PDF for side events, satellites and later rounds. The series runs through December 21.",
     "sourceIds": [
       "wynn-world-2026-announcement",
       "wynn-world-2026-main",
@@ -8014,13 +8060,17 @@
       "wynn-world-2026-schedule",
       "wynn-world-2026-hotel"
     ],
-    "checkedAt": "2026-09-24T05:12:01Z",
-    "updatedAt": "2026-09-16T05:14:30Z",
+    "checkedAt": "2026-12-13T15:34:09Z",
+    "updatedAt": "2026-12-13T15:34:09Z",
     "reviewNote": null,
     "changes": [
       {
         "date": "2026-09-16T05:14:30Z",
         "text": "Added the officially announced 2026 festival, three headline buy-ins, dated starts, event guarantees and Wynn travel links."
+      },
+      {
+        "date": "2026-12-13T15:34:09Z",
+        "text": "Added World Championship starting flights and marked the dedicated hotel booking window closed."
       }
     ],
     "tournaments": [
@@ -8045,15 +8095,30 @@
         "sessions": [
           {
             "id": "world-championship-start-1",
-            "label": "First starting flight",
+            "label": "Day 1A",
             "date": "2026-12-13",
+            "time": "11:00",
+            "kind": "entry"
+          },
+          {
+            "id": "world-championship-day-1b",
+            "label": "Day 1B",
+            "date": "2026-12-14",
+            "time": "11:00",
+            "kind": "entry"
+          },
+          {
+            "id": "world-championship-day-1c",
+            "label": "Day 1C",
+            "date": "2026-12-15",
             "time": "11:00",
             "kind": "entry"
           }
         ],
         "sourceIds": [
           "wynn-world-2026-main",
-          "wynn-world-2026-announcement"
+          "wynn-world-2026-announcement",
+          "wynn-world-2026-schedule"
         ]
       },
       {
@@ -10078,7 +10143,7 @@
       "pokerstars-manila-calendar",
       "pokerstars-manila-venue"
     ],
-    "checkedAt": "2026-10-01T05:19:00Z",
+    "checkedAt": "2026-12-13T15:23:26Z",
     "updatedAt": "2026-10-01T05:22:17Z",
     "reviewNote": null,
     "changes": [
@@ -10141,7 +10206,7 @@
       "pokerstars-manila-calendar",
       "pokerstars-manila-venue"
     ],
-    "checkedAt": "2026-10-01T05:19:00Z",
+    "checkedAt": "2026-12-13T15:23:26Z",
     "updatedAt": "2026-10-01T05:22:17Z",
     "reviewNote": "The calendar gives PHP 20 million for the main event, but its separate series-total row appears inconsistent. No series-total guarantee is reproduced here; confirm final guarantees with the organizer.",
     "changes": [
@@ -10282,17 +10347,17 @@
       "url": "https://www.venetianlasvegas.com/resort/casino/poker.html"
     },
     "status": "scheduled",
-    "description": "A November 16–December 23 Las Vegas series. Published highlights include USD 800 Hold’em on December 3–6 and the USD 2,200 PokerAtlas Championship title event on December 12–14. Exact entry-flight times remain unconfirmed here.",
+    "description": "DeepStack Extravaganza IV runs November 16 to December 23 at The Venetian. The USD 2,200 championship ends December 14. Two later Hold’em events have lower buy-ins and separate guarantees.",
     "registration": "Check the official calendar and poker room for entry requirements and payment instructions before travelling.",
     "registrationUrl": "https://www.venetianlasvegas.com/resort/casino/poker/deepstack-extravaganza-poker-tournament.html",
     "scheduleUrl": "https://www.venetianlasvegas.com/resort/casino/poker/deepstack-extravaganza-poker-tournament.html",
-    "scheduleCoverage": "Selected published event windows; use the official schedule for entry flights and full structures.",
+    "scheduleCoverage": "Selected event windows only. Check the official calendar for individual entry flights and registration deadlines.",
     "sourceIds": [
       "venetian-deepstack-calendar",
       "venetian-poker-room"
     ],
-    "checkedAt": "2026-10-07T04:21:35Z",
-    "updatedAt": "2026-10-07T04:21:35Z",
+    "checkedAt": "2026-12-13T15:22:18Z",
+    "updatedAt": "2026-12-13T15:34:09Z",
     "reviewNote": null,
     "changes": [
       {
@@ -10302,9 +10367,82 @@
       {
         "date": "2026-10-07T04:21:35Z",
         "text": "Added published December headline buy-ins and event windows; precise entry starts remain unconfirmed."
+      },
+      {
+        "date": "2026-12-13T15:34:09Z",
+        "text": "Added two December Hold’em highlights, their guarantees and the final series dates."
       }
     ],
-    "tournaments": []
+    "tournaments": [
+      {
+        "id": "nlh-500k",
+        "slug": "nlh-500k",
+        "number": "nlh-500k",
+        "name": "No Limit Hold’em $500K GTD",
+        "game": "NLH",
+        "category": "side",
+        "buyIn": {
+          "amount": 1100,
+          "currency": "USD"
+        },
+        "fee": null,
+        "guarantee": {
+          "amount": 500000,
+          "currency": "USD"
+        },
+        "startingStack": null,
+        "levels": null,
+        "reentry": null,
+        "lateRegistration": null,
+        "endDate": "2026-12-20",
+        "sessions": [
+          {
+            "id": "nlh-500k-start",
+            "label": "Published start",
+            "date": "2026-12-17",
+            "time": null,
+            "kind": "entry"
+          }
+        ],
+        "sourceIds": [
+          "venetian-deepstack-calendar"
+        ]
+      },
+      {
+        "id": "nlh-150k",
+        "slug": "nlh-150k",
+        "number": "nlh-150k",
+        "name": "No Limit Hold’em $150K GTD",
+        "game": "NLH",
+        "category": "side",
+        "buyIn": {
+          "amount": 600,
+          "currency": "USD"
+        },
+        "fee": null,
+        "guarantee": {
+          "amount": 150000,
+          "currency": "USD"
+        },
+        "startingStack": null,
+        "levels": null,
+        "reentry": null,
+        "lateRegistration": null,
+        "endDate": "2026-12-23",
+        "sessions": [
+          {
+            "id": "nlh-150k-start",
+            "label": "Published start",
+            "date": "2026-12-20",
+            "time": null,
+            "kind": "entry"
+          }
+        ],
+        "sourceIds": [
+          "venetian-deepstack-calendar"
+        ]
+      }
+    ]
   },
   {
     "id": "apat-reading-2026",
@@ -10569,7 +10707,7 @@
       "apt-jeju-classic-2027-events",
       "apt-jeju-classic-2027-info"
     ],
-    "checkedAt": "2026-10-08T05:24:14.357579Z",
+    "checkedAt": "2026-12-13T15:23:27Z",
     "updatedAt": "2026-10-08T05:30:59.513487Z",
     "reviewNote": null,
     "changes": [
@@ -10641,7 +10779,7 @@
       "dpf-2027-schedule",
       "dublin-bonnington"
     ],
-    "checkedAt": "2026-10-10T05:33:51.662089+00:00",
+    "checkedAt": "2026-12-13T15:23:28Z",
     "updatedAt": "2026-10-10T05:33:51.662089+00:00",
     "reviewNote": null,
     "changes": [
@@ -10807,7 +10945,7 @@
       "festival-bratislava-2027",
       "bratislava-banco"
     ],
-    "checkedAt": "2026-10-12T05:07:38.206095+00:00",
+    "checkedAt": "2026-12-13T15:23:28Z",
     "updatedAt": "2026-10-12T05:07:38.206095+00:00",
     "changes": [
       {
@@ -11348,7 +11486,7 @@
     "sourceIds": [
       "merit-western-2027-official"
     ],
-    "checkedAt": "2026-10-21T05:02:27.823647Z",
+    "checkedAt": "2026-12-13T15:22:32Z",
     "updatedAt": "2026-10-21T05:02:27.823647Z",
     "reviewNote": "Accommodation copy refers to different hotels and promotions; confirm directly before booking.",
     "changes": [
@@ -11450,7 +11588,7 @@
       "galway-2027-official",
       "galmont-directions"
     ],
-    "checkedAt": "2026-10-22T05:02:38.978705Z",
+    "checkedAt": "2026-12-13T15:22:32Z",
     "updatedAt": "2026-10-22T05:02:38.978705Z",
     "reviewNote": null,
     "changes": [
@@ -11595,7 +11733,7 @@
       "capt-seefeld-2027-official",
       "capt-seefeld-2027-schedule"
     ],
-    "checkedAt": "2026-10-24T05:04:41.327729Z",
+    "checkedAt": "2026-12-13T15:34:09Z",
     "updatedAt": "2026-10-24T05:04:41.327729Z",
     "reviewNote": null,
     "changes": [
@@ -11725,24 +11863,91 @@
       "url": "https://www.pokerstarslive.com/pokerstarsopen/campione/"
     },
     "status": "scheduled",
-    "description": "The opening 2027 PokerStars Open stop at Casino di Campione on Lake Lugano. Festival dates are confirmed; individual event dates and buy-ins are still to be announced.",
+    "description": "Casino di Campione hosts the opening 2027 PokerStars Open stop on Lake Lugano. The EUR 250 Warm Up begins January 8 and the EUR 1,250 Main Event runs January 9–17.",
     "registration": "Age 18+. Bring a valid government-issued passport or EU citizen ID card. Smart casual dress is required. On-site payment options and regional account restrictions are explained by the organizer.",
     "registrationUrl": "https://www.pokerstarslive.com/pokerstarsopen/campione/",
     "scheduleUrl": "https://www.pokerstarslive.com/pokerstarsopen/campione/",
-    "scheduleCoverage": "The organizer has confirmed the series dates. Selected event dates, buy-ins and start times will be added when officially published.",
+    "scheduleCoverage": "PokerStars has published key event windows. Check the full schedule for individual flights, exact times and late registration.",
     "sourceIds": [
       "pokerstars-open-campione-2027-official"
     ],
-    "checkedAt": "2026-10-26T06:38:34.784432Z",
-    "updatedAt": "2026-10-26T06:38:34.784432Z",
+    "checkedAt": "2026-12-13T15:22:33Z",
+    "updatedAt": "2026-12-13T15:34:09Z",
     "reviewNote": null,
     "changes": [
       {
         "date": "2026-10-26T06:38:34.784432Z",
         "text": "Added confirmed series dates, venue and entry requirements; event schedule remains unannounced."
+      },
+      {
+        "date": "2026-12-13T15:34:09Z",
+        "text": "Added the Main Event and Warm Up dates and buy-ins from the organizer’s key dates."
       }
     ],
-    "tournaments": []
+    "tournaments": [
+      {
+        "id": "main-event",
+        "slug": "main-event",
+        "number": "main-event",
+        "name": "PokerStars Open Main Event",
+        "game": "Poker",
+        "category": "main",
+        "buyIn": {
+          "amount": 1250,
+          "currency": "EUR"
+        },
+        "fee": null,
+        "guarantee": null,
+        "startingStack": null,
+        "levels": null,
+        "reentry": null,
+        "lateRegistration": null,
+        "endDate": "2027-01-17",
+        "sessions": [
+          {
+            "id": "main-event-start",
+            "label": "Published start",
+            "date": "2027-01-09",
+            "time": null,
+            "kind": "entry"
+          }
+        ],
+        "sourceIds": [
+          "pokerstars-open-campione-2027-official"
+        ]
+      },
+      {
+        "id": "warm-up",
+        "slug": "warm-up",
+        "number": "warm-up",
+        "name": "PokerStars Open Warm Up",
+        "game": "Poker",
+        "category": "side",
+        "buyIn": {
+          "amount": 250,
+          "currency": "EUR"
+        },
+        "fee": null,
+        "guarantee": null,
+        "startingStack": null,
+        "levels": null,
+        "reentry": null,
+        "lateRegistration": null,
+        "endDate": "2027-01-10",
+        "sessions": [
+          {
+            "id": "warm-up-start",
+            "label": "Published start",
+            "date": "2027-01-08",
+            "time": null,
+            "kind": "entry"
+          }
+        ],
+        "sourceIds": [
+          "pokerstars-open-campione-2027-official"
+        ]
+      }
+    ]
   },
   {
     "id": "apt-taipei-2027",
@@ -11769,7 +11974,7 @@
       "apt-taipei-2027-official",
       "apt-taipei-2027-info"
     ],
-    "checkedAt": "2026-10-26T06:38:34.784432Z",
+    "checkedAt": "2026-12-13T15:23:29Z",
     "updatedAt": "2026-10-26T06:38:34.784432Z",
     "reviewNote": null,
     "changes": [
@@ -11805,7 +12010,7 @@
       "venetian-nye-2026-schedule",
       "venetian-poker-room"
     ],
-    "checkedAt": "2026-10-29T06:14:05Z",
+    "checkedAt": "2026-12-13T15:22:33Z",
     "updatedAt": "2026-10-29T06:14:05Z",
     "reviewNote": "The official table labels December 26 rows as 2025 despite the 2026–2027 series heading. Those conflicting rows are excluded; confirm them with the organizer.",
     "changes": [
@@ -12228,7 +12433,7 @@
       "capt-calendar",
       "capt-innsbruck-nov-2026"
     ],
-    "checkedAt": "2026-10-31T05:06:20.698519Z",
+    "checkedAt": "2026-12-13T15:23:30Z",
     "updatedAt": "2026-10-31T05:06:20.698519Z",
     "reviewNote": null,
     "changes": [
@@ -12265,7 +12470,7 @@
       "capt-calendar",
       "linz-visitor"
     ],
-    "checkedAt": "2026-11-01T05:03:51.044609+00:00",
+    "checkedAt": "2026-12-13T15:23:30Z",
     "updatedAt": "2026-11-01T05:03:51.044609+00:00",
     "reviewNote": null,
     "changes": [
@@ -12301,7 +12506,7 @@
       "capt-calendar",
       "velden-visitor"
     ],
-    "checkedAt": "2026-11-02T05:01:05.402808+00:00",
+    "checkedAt": "2026-12-13T15:23:30Z",
     "updatedAt": "2026-11-02T05:01:05.402808+00:00",
     "reviewNote": null,
     "changes": [
@@ -12337,7 +12542,7 @@
       "capt-calendar",
       "salzburg-visitor"
     ],
-    "checkedAt": "2026-11-02T05:01:05.402808+00:00",
+    "checkedAt": "2026-12-13T15:23:30Z",
     "updatedAt": "2026-11-02T05:01:05.402808+00:00",
     "reviewNote": null,
     "changes": [
@@ -12372,7 +12577,7 @@
     "sourceIds": [
       "banco-masters-47-2027"
     ],
-    "checkedAt": "2026-11-04T05:02:45.163919+00:00",
+    "checkedAt": "2026-12-13T15:22:35Z",
     "updatedAt": "2026-11-04T05:02:45.163919+00:00",
     "reviewNote": null,
     "changes": [
@@ -12463,7 +12668,7 @@
     "sourceIds": [
       "salzburg-new-year-2027"
     ],
-    "checkedAt": "2026-11-05T04:58:06.477092+00:00",
+    "checkedAt": "2026-12-13T15:22:35Z",
     "updatedAt": "2026-11-05T04:58:06.477092+00:00",
     "reviewNote": null,
     "changes": [
@@ -12529,7 +12734,7 @@
       "donegal-winter-2027-official",
       "letterkenny-radisson"
     ],
-    "checkedAt": "2026-11-07T05:07:37.613620Z",
+    "checkedAt": "2026-12-13T15:34:09Z",
     "updatedAt": "2026-11-07T05:07:37.613620Z",
     "reviewNote": null,
     "changes": [
@@ -12674,7 +12879,7 @@
       "ipt-final-2026-official",
       "dublin-green-isle"
     ],
-    "checkedAt": "2026-11-08T05:41:16.536580Z",
+    "checkedAt": "2026-12-13T15:22:35Z",
     "updatedAt": "2026-11-08T05:41:16.536580Z",
     "reviewNote": null,
     "changes": [

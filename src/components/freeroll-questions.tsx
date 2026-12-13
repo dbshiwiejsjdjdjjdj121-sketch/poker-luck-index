@@ -24,7 +24,7 @@ export function FreerollQuestions() {
       <article>
         <h3>How do I find freerolls running today?</h3>
         <p>Choose “Today” for confirmed dated starts in the venue’s local time. We exclude dates whose source check is over 48 hours old. Recurring online programs without a confirmed date remain in the main directory; check their official lobby.</p>
-        <Link href="/freerolls?when=today">See confirmed starts today ↗</Link>
+        <Link href="/freerolls?when=today">Check today’s listings ↗</Link>
       </article>
       <article>
         <h3>Which freerolls can I enter from the US or UK?</h3>
